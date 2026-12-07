@@ -1,0 +1,8 @@
+# VLM 主评测模块独立环境参考（单卡 24GB 友好）
+-r base.txt
+torch>=2.3.0
+transformers>=4.49.0
+accelerate>=0.34.0
+qwen-vl-utils>=0.0.8
+# 如显存紧张（<20GB），可安装 bitsandbytes 启用 --load_in_4bit
+bitsandbytes>=0.43.0

@@ -1,0 +1,48 @@
+# Local environment & secrets
+.env
+.env.local
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large datasets, images, and offline caches (NEVER commit to Git)
+data/
+cache/
+raw_images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.mp4
+*.avi
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.parquet
+
+# Allow small exported figures under results/figures/ ONLY if explicitly added with git add -f
+# Model weights & checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+checkpoints/
+weights/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

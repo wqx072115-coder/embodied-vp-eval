@@ -1,0 +1,8 @@
+# 视觉定位模块（GroundingDINO）独立环境参考
+# 使用 HuggingFace Transformers 原生 AutoModelForZeroShotObjectDetection，免 C++ CUDA 编译痛苦！
+-r base.txt
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.45.0
+accelerate>=0.34.0
+opencv-python>=4.9.0

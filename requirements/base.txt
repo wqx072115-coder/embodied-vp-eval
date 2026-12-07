@@ -1,0 +1,10 @@
+# 公共轻量依赖（数据下载、指标汇总、幻觉分析与科研绘图）
+datasets>=2.20.0
+huggingface_hub>=0.24.0
+Pillow>=10.0.0
+PyYAML>=6.0.1
+python-dotenv>=1.0.1
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+tqdm>=4.66.0

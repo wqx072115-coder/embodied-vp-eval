@@ -1,0 +1,9 @@
+# 语义分割模块（SAM 2）独立环境参考
+# 建议在语义分割成员的 GPU 独立 conda 环境中安装，避免与 VLM 环境冲突
+-r base.txt
+torch>=2.3.0
+torchvision>=0.18.0
+opencv-python>=4.9.0
+# SAM 2 官方包（任选其一：HuggingFace transformers >=4.49 或 sam2 源码安装）
+transformers>=4.49.0
+# pip install git+https://github.com/facebookresearch/sam2.git
