@@ -58,8 +58,8 @@ _COLORS_AND_ADJS = {
 
 def extract_query_phrases(question_text: str, max_phrases: int = 5) -> List[str]:
     """Extract lightweight object noun phrases from ERQA question stem."""
-    # Keep question stem before multiple-choice list ("A. ...")
-    stem = re.split(r"\n\s*[A-D][\.\)]\s+", question_text, maxsplit=1)[0]
+    # Keep question stem before ERQA "Choices: A. ..." or newline option list
+    stem = re.split(r"(?:\bChoices\s*:|\n\s*[A-D][\.\)]\s+)", question_text, maxsplit=1)[0]
     tokens = re.findall(r"[a-zA-Z]+", stem.lower())
 
     phrases: List[str] = []
