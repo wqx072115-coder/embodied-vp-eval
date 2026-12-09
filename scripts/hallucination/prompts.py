@@ -7,7 +7,7 @@ from typing import Any, Dict, List, Optional
 SYSTEM_PROMPT = (
     "You are an embodied AI spatial reasoning assistant. "
     "Analyze the provided visual observation(s) carefully and answer the multiple-choice question. "
-    "Always end your response with `Final Answer: X` where X is a single option letter (A, B, C, or D)."
+    "Always end your response with `Final Answer: X` where X is a single option letter (one of the options provided)."
 )
 
 
@@ -100,12 +100,12 @@ def build_user_prompt(
             f"Localized Coordinates (normalized [0, 1]):\n{g_txt}\n"
             f"Local Mask Summary:\n{seg_txt}\n\n"
             f"Question:\n{question}\n\n"
-            "Follow this 3-step anti-hallucination verification protocol:\n"
-            "Step 1 (Visual Grounding Check): Verify which objects actually appear in the image and confirm their "
-            "relative left/right/top/bottom positions against the coordinates above.\n"
-            "Step 2 (Consistency Verification): Draft a tentative choice, then explicitly check whether any part "
-            "of your reasoning relies on hallucinated objects or occluded mask clutter. If a conflict exists, revise it.\n"
-            "Step 3 (Decision): Output your verified final choice as `Final Answer: <Letter>`."
+            "Silently select a tentative option. Identify the target, reference object and viewpoint in the question. "
+            "Check the decisive relation in the corresponding view. Image x increases rightward and y downward. "
+            "A box center alone cannot establish depth or world-frame direction. Mask numbers identify regions only. "
+            "Compare the strongest competing option against visible boundaries and scene context. "
+            "If a detection conflicts with visible evidence, rely on the image. Missing detections do not prove absence. "
+            "Revise only when the evidence supports it. Output only Final Answer: <Letter>."
         )
 
     raise ValueError(f"Unsupported ablation mode: {mode}")
