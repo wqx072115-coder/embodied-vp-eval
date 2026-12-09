@@ -121,7 +121,13 @@ def _mock_predict(qid: str, gt: str, mode: str) -> str:
 class Qwen25VLRunner:
     """Inference wrapper for Qwen2.5-VL-7B-Instruct (supports multi-image & optional 4-bit)."""
 
-    def __init__(self, model_path: str, max_new_tokens: int = 256, load_in_4bit: bool = False):
+    def __init__(
+        self,
+        model_path: str,
+        max_new_tokens: int = 256,
+        load_in_4bit: bool = False,
+        max_pixels: int = 512 * 28 * 28,
+    ):
         import torch
         from transformers import AutoProcessor
 
@@ -130,21 +136,42 @@ class Qwen25VLRunner:
         except ImportError:
             from transformers import AutoModelForImageTextToText as ModelCls
 
-        print(f"Loading VLM: {model_path} (load_in_4bit={load_in_4bit})")
-        kwargs: Dict[str, Any] = {"device_map": "auto"}
+        use_bf16 = torch.cuda.is_available() and torch.cuda.is_bf16_supported()
+        compute_dtype = torch.bfloat16 if use_bf16 else (torch.float16 if torch.cuda.is_available() else torch.float32)
+
+        print(
+            f"Loading VLM: {model_path} "
+            f"(load_in_4bit={load_in_4bit}, dtype={compute_dtype}, max_pixels={max_pixels})"
+        )
+        kwargs: Dict[str, Any] = {
+            "device_map": "cuda:0" if torch.cuda.is_available() else "cpu",
+            "attn_implementation": "sdpa",
+        }
         if load_in_4bit:
             from transformers import BitsAndBytesConfig
 
             kwargs["quantization_config"] = BitsAndBytesConfig(
                 load_in_4bit=True,
-                bnb_4bit_compute_dtype=torch.bfloat16,
+                bnb_4bit_compute_dtype=compute_dtype,
                 bnb_4bit_quant_type="nf4",
+                bnb_4bit_use_double_quant=True,
             )
         else:
-            kwargs["torch_dtype"] = torch.bfloat16 if torch.cuda.is_available() else torch.float32
+            kwargs["torch_dtype"] = compute_dtype
 
-        self.processor = AutoProcessor.from_pretrained(model_path)
-        self.model = ModelCls.from_pretrained(model_path, **kwargs)
+        try:
+            self.processor = AutoProcessor.from_pretrained(
+                model_path,
+                min_pixels=256 * 28 * 28,
+                max_pixels=max_pixels,
+            )
+        except TypeError:
+            self.processor = AutoProcessor.from_pretrained(model_path)
+        try:
+            self.model = ModelCls.from_pretrained(model_path, **kwargs)
+        except Exception:
+            kwargs.pop("attn_implementation", None)
+            self.model = ModelCls.from_pretrained(model_path, **kwargs)
         self.model.eval()
         self.max_new_tokens = max_new_tokens
 
@@ -174,7 +201,11 @@ class Qwen25VLRunner:
                 do_sample=False,
             )
         gen_ids = output_ids[:, inputs.input_ids.shape[1] :]
-        return self.processor.batch_decode(gen_ids, skip_special_tokens=True)[0].strip()
+        text = self.processor.batch_decode(gen_ids, skip_special_tokens=True)[0].strip()
+        del inputs, output_ids, gen_ids
+        if len(images) >= 3 and torch.cuda.is_available():
+            torch.cuda.empty_cache()
+        return text
 
 
 def main() -> None:
@@ -193,6 +224,12 @@ def main() -> None:
     parser.add_argument("--som_density", type=str, default="dense", choices=["sparse", "dense"])
     parser.add_argument("--include_crop", action="store_true", help="Append Top-1 zoom-in crop in grounding mode")
     parser.add_argument("--load_in_4bit", action="store_true", help="Enable 4-bit quantization for <20GB VRAM")
+    parser.add_argument(
+        "--max_pixels",
+        type=int,
+        default=512 * 28 * 28,
+        help="Max pixels per image for Qwen2.5-VL processor (prevents OOM on 4-image 4MP samples)",
+    )
     parser.add_argument("--limit", type=int, default=0, help="Evaluate only first N samples (0 = all)")
     parser.add_argument("--resume", action="store_true", help="Skip already evaluated question_ids")
     parser.add_argument("--mock", action="store_true", help="Run deterministic offline smoke test without GPU")
@@ -227,6 +264,7 @@ def main() -> None:
             model_path=model_path,
             max_new_tokens=int(m_cfg.get("max_new_tokens", 256)),
             load_in_4bit=args.load_in_4bit,
+            max_pixels=args.max_pixels,
         )
 
     for sample in tqdm(samples, desc=f"Eval [{model_tag} | {args.mode}]"):
