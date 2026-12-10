@@ -5,17 +5,20 @@ grounding to obtain normalized BBoxes, renders boxed images & Top-1 zoom-in crop
 and exports lightweight `results/meta/grounding_boxes.json` for GitHub sync.
 
 Usage:
-  python scripts/grounding/run_grounding.py --mock
+  python scripts/grounding/run_grounding.py --mock --limit 3 --run_name smoke
   python scripts/grounding/run_grounding.py --box_threshold 0.30 --text_threshold 0.25
 """
 
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
+import math
 import os
 import re
 import sys
 from pathlib import Path
+from time import perf_counter
 from typing import Any, Dict, List, Tuple
 
 from PIL import Image, ImageDraw
@@ -30,7 +33,6 @@ from scripts.common.io_utils import (
     load_config,
     load_env,
     load_samples,
-    resolve_data_path,
     set_seed,
     write_json,
 )
@@ -128,15 +130,20 @@ def _save_top1_crop(
 
 
 def _load_grounding_dino(model_id: str):
-    import torch
+    from huggingface_hub import try_to_load_from_cache
     from transformers import AutoModelForZeroShotObjectDetection, AutoProcessor
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    device = "cuda"
     print(f"Loading GroundingDINO model: {model_id} on {device}")
     processor = AutoProcessor.from_pretrained(model_id)
     model = AutoModelForZeroShotObjectDetection.from_pretrained(model_id).to(device)
     model.eval()
-    return processor, model, device
+    revision = getattr(model.config, "_commit_hash", None)
+    if revision is None and not Path(model_id).is_dir():
+        config_path = try_to_load_from_cache(model_id, "config.json")
+        if isinstance(config_path, str):
+            revision = Path(config_path).parent.name
+    return processor, model, device, revision
 
 
 def _run_dino_single(
@@ -181,17 +188,22 @@ def _run_dino_single(
 
     dets: List[Dict[str, Any]] = []
     for box, score, label in zip(boxes, scores, labels):
+        if not all(math.isfinite(value) for value in (*box, score)):
+            continue
         x1, y1, x2, y2 = box
+        normalized = [
+            round(max(0.0, min(1.0, x1 / w)), 4),
+            round(max(0.0, min(1.0, y1 / h)), 4),
+            round(max(0.0, min(1.0, x2 / w)), 4),
+            round(max(0.0, min(1.0, y2 / h)), 4),
+        ]
+        if normalized[0] >= normalized[2] or normalized[1] >= normalized[3]:
+            continue
         dets.append(
             {
                 "label": str(label).strip(),
                 "score": round(float(score), 4),
-                "bbox_xyxy_norm": [
-                    round(max(0.0, min(1.0, x1 / w)), 4),
-                    round(max(0.0, min(1.0, y1 / h)), 4),
-                    round(max(0.0, min(1.0, x2 / w)), 4),
-                    round(max(0.0, min(1.0, y2 / h)), 4),
-                ],
+                "bbox_xyxy_norm": normalized,
             }
         )
     dets.sort(key=lambda d: d["score"], reverse=True)
@@ -199,6 +211,7 @@ def _run_dino_single(
 
 
 def main() -> None:
+    started = perf_counter()
     load_env()
     cfg = load_config()
     g_cfg = cfg["visual_prompting"]["grounding"]
@@ -213,27 +226,109 @@ def main() -> None:
     parser.add_argument("--text_threshold", type=float, default=g_cfg["text_threshold"])
     parser.add_argument("--max_boxes", type=int, default=g_cfg["max_boxes_per_image"])
     parser.add_argument("--mock", action="store_true", help="Run offline mock grounding without GPU weights")
+    parser.add_argument("--limit", type=int, help="Process at most this many selected questions")
+    parser.add_argument("--question_ids", nargs="+", help="Select question IDs in frozen manifest order")
+    parser.add_argument("--run_name", help="New directory under cache/grounding_runs")
     args = parser.parse_args()
 
-    set_seed(cfg["project"]["seed"])
-    samples = load_samples()
-    data_dir = get_data_dir()
+    if (args.mock or args.limit is not None or args.question_ids) and args.run_name is None:
+        parser.error("--mock, --limit and --question_ids require --run_name")
+    if args.limit is not None and args.limit < 1:
+        parser.error("--limit must be positive")
+    if args.run_name is not None and not re.fullmatch(r"[A-Za-z0-9_-]+", args.run_name):
+        parser.error("--run_name may only contain letters, digits, underscores and hyphens")
 
-    processor = model = device = None
+    samples = load_samples()
+    if args.question_ids:
+        requested = set(args.question_ids)
+        unknown = requested - {sample["question_id"] for sample in samples}
+        if unknown:
+            parser.error(f"unknown question IDs: {', '.join(sorted(unknown))}")
+        if len(requested) != len(args.question_ids):
+            parser.error("--question_ids contains duplicates")
+        samples = [sample for sample in samples if sample["question_id"] in requested]
+    if args.limit is not None:
+        samples = samples[: args.limit]
+    if not samples:
+        parser.error("no samples selected")
+
+    data_dir = get_data_dir().resolve()
+    output_dir = data_dir / "cache" / "grounding"
+    out_json = REPO_ROOT / "results" / "meta" / "grounding_boxes.json"
+    if args.run_name:
+        output_dir = data_dir / "cache" / "grounding_runs" / args.run_name
+        if output_dir.parent.resolve() != output_dir.parent:
+            parser.error("named run output parents must not be symlinks")
+        if output_dir.exists() or output_dir.is_symlink():
+            parser.error(f"run output already exists: {output_dir}")
+        out_json = output_dir / "grounding_boxes.json"
+
+    device = "mock"
+    model_info = None
+    load_seconds = warmup_seconds = inference_seconds = render_seconds = 0.0
+    seed = cfg["project"]["seed"]
     if not args.mock:
-        processor, model, device = _load_grounding_dino(args.model_id)
+        import torch
+        import transformers
+
+        if not torch.cuda.is_available():
+            raise RuntimeError("CUDA is required for real grounding; no CUDA device is visible")
+        torch.cuda.synchronize()
+        torch.cuda.reset_peak_memory_stats()
+    set_seed(seed)
+    if args.run_name:
+        output_dir.mkdir(parents=True, exist_ok=False)
+        (output_dir / "boxed").mkdir()
+        (output_dir / "crops").mkdir()
+    else:
+        (output_dir / "boxed").mkdir(parents=True, exist_ok=True)
+
+    pad_ratio = float(g_cfg.get("crop_padding_ratio", 0.12))
+    if not args.mock:
+        before = perf_counter()
+        processor, model, device, revision = _load_grounding_dino(args.model_id)
+        torch.cuda.synchronize()
+        load_seconds = perf_counter() - before
+        model_info = {
+            "id": args.model_id,
+            "revision": revision,
+            "model_class": type(model).__name__,
+            "transformers_version": transformers.__version__,
+            "torch_version": torch.__version__,
+            "cuda_runtime": torch.version.cuda,
+            "parameter_device": str(next(model.parameters()).device),
+            "gpu": torch.cuda.get_device_name(),
+        }
+        first = samples[0]
+        with Image.open(data_dir / first["image_paths"][0]) as source:
+            warmup_image = source.convert("RGB")
+        before = perf_counter()
+        _run_dino_single(
+            processor, model, device, warmup_image, extract_query_phrases(first["question"]),
+            args.box_threshold, args.text_threshold, args.max_boxes,
+        )
+        torch.cuda.synchronize()
+        warmup_seconds = perf_counter() - before
+        print(f"CUDA warm-up complete in {warmup_seconds:.3f} s", flush=True)
 
     all_meta: Dict[str, Any] = {}
-    pad_ratio = float(g_cfg.get("crop_padding_ratio", 0.12))
+    sample_ids = []
+    by_type: Dict[str, Dict[str, int]] = {}
 
     for sample in tqdm(samples, desc="Grounding"):
         qid = sample["question_id"]
         phrases = extract_query_phrases(sample["question"])
         img_entries: List[Dict[str, Any]] = []
+        qtype = sample["question_type"]
+        sample_ids.append({"question_id": qid, "question_type": qtype, "num_images": len(sample["image_paths"])})
+        counts = by_type.setdefault(
+            qtype, dict(questions=0, images=0, detected_images=0, boxes=0, successful_crops=0),
+        )
+        counts["questions"] += 1
 
         for img_idx, rel_img in enumerate(sample["image_paths"]):
-            src_path = resolve_data_path(rel_img)
-            img = Image.open(src_path).convert("RGB")
+            with Image.open(data_dir / rel_img) as source:
+                img = source.convert("RGB")
             w, h = img.size
 
             if args.mock:
@@ -246,6 +341,8 @@ def main() -> None:
                     },
                 ][: args.max_boxes]
             else:
+                torch.cuda.synchronize()
+                before = perf_counter()
                 dets = _run_dino_single(
                     processor,
                     model,
@@ -256,20 +353,26 @@ def main() -> None:
                     args.text_threshold,
                     args.max_boxes,
                 )
+                torch.cuda.synchronize()
+                inference_seconds += perf_counter() - before
 
-            boxed_rel = f"cache/grounding/boxed/{qid}_{img_idx}.jpg"
-            boxed_abs = data_dir / boxed_rel
-            boxed_abs.parent.mkdir(parents=True, exist_ok=True)
+            before = perf_counter()
+            boxed_abs = output_dir / "boxed" / f"{qid}_{img_idx}.jpg"
             _draw_boxes(img, dets).save(boxed_abs, format="JPEG", quality=88)
 
-            crop_rel = f"cache/grounding/crops/{qid}_{img_idx}_top1.jpg"
-            has_crop = _save_top1_crop(img, dets, data_dir / crop_rel, pad_ratio=pad_ratio)
+            crop_abs = output_dir / "crops" / f"{qid}_{img_idx}_top1.jpg"
+            has_crop = _save_top1_crop(img, dets, crop_abs, pad_ratio=pad_ratio)
+            render_seconds += perf_counter() - before
+            counts["images"] += 1
+            counts["detected_images"] += bool(dets)
+            counts["boxes"] += len(dets)
+            counts["successful_crops"] += has_crop
 
             img_entries.append(
                 {
                     "img_idx": img_idx,
-                    "boxed_rel_path": boxed_rel,
-                    "crop_rel_path": crop_rel if has_crop else None,
+                    "boxed_rel_path": boxed_abs.relative_to(data_dir).as_posix(),
+                    "crop_rel_path": crop_abs.relative_to(data_dir).as_posix() if has_crop else None,
                     "width": w,
                     "height": h,
                     "detections": dets,
@@ -278,10 +381,49 @@ def main() -> None:
 
         all_meta[qid] = {"query_phrases": phrases, "images": img_entries}
 
-    out_json = REPO_ROOT / "results" / "meta" / "grounding_boxes.json"
     write_json(out_json, all_meta)
+    write_json(output_dir / "sample_ids.json", sample_ids)
+    totals = {key: sum(group[key] for group in by_type.values()) for key in counts}
+    n_images = totals["images"]
+    n_detected = totals["detected_images"]
+    n_crops = totals["successful_crops"]
+    summary = {
+        "run_name": args.run_name,
+        "mock": args.mock,
+        "device": device,
+        "model": model_info,
+        "config": {
+            "model_id": args.model_id,
+            "seed": seed,
+            "box_threshold": args.box_threshold,
+            "text_threshold": args.text_threshold,
+            "max_boxes": args.max_boxes,
+            "crop_padding_ratio": pad_ratio,
+            "limit": args.limit,
+            "question_ids": args.question_ids,
+            "manifest_sha256": sha256((REPO_ROOT / "configs/samples.json").read_bytes()).hexdigest(),
+        },
+        **totals,
+        "undetected_images": n_images - n_detected,
+        "detection_rate": n_detected / n_images,
+        "mean_boxes_per_image": totals["boxes"] / n_images,
+        "crop_rate_per_image": n_crops / n_images,
+        "crop_success_rate_when_detected": n_crops / n_detected if n_detected else None,
+        "by_question_type": by_type,
+        "timing_seconds": {
+            "model_load": load_seconds if not args.mock else None,
+            "warmup": warmup_seconds if not args.mock else None,
+            "inference_total": inference_seconds if not args.mock else None,
+            "inference_per_image": inference_seconds / n_images if not args.mock else None,
+            "render_total": render_seconds,
+            "end_to_end": perf_counter() - started,
+        },
+        "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated() if not args.mock else None,
+        "cuda_peak_reserved_bytes": torch.cuda.max_memory_reserved() if not args.mock else None,
+    }
+    write_json(output_dir / "summary.json", summary)
     print(f"Saved grounding boxes metadata to {out_json}")
-    print(f"Boxed/cropped images saved under {data_dir / 'cache/grounding'}")
+    print(f"Boxed/cropped images and run statistics saved under {output_dir}")
 
 
 if __name__ == "__main__":
