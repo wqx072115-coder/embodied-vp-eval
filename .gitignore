@@ -13,9 +13,9 @@ __pycache__/
 venv/
 
 # Large datasets, images, and offline caches (NEVER commit to Git)
-data/
-cache/
-raw_images/
+/data/
+/cache/
+/raw_images/
 *.jpg
 *.jpeg
 *.png

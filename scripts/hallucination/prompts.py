@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any, Dict, List, Optional
 
 SYSTEM_PROMPT = (
@@ -9,6 +10,16 @@ SYSTEM_PROMPT = (
     "Analyze the provided visual observation(s) carefully and answer the multiple-choice question. "
     "Always end your response with `Final Answer: X` where X is a single option letter (one of the options provided)."
 )
+
+_DIRECT_ANSWER_SUFFIX_RE = re.compile(
+    r"\s*Please\s+answer\s+directly\s+with\s+only\s+the\s+letter[^\n]*$",
+    re.IGNORECASE,
+)
+
+
+def strip_direct_answer_suffix(question: str) -> str:
+    """Remove ERQA's trailing 'answer directly with only the letter' instruction for CoT/self-check."""
+    return _DIRECT_ANSWER_SUFFIX_RE.sub("", question).strip()
 
 
 def format_grounding_evidence(grounding_entry: Optional[Dict[str, Any]]) -> str:
@@ -93,19 +104,22 @@ def build_user_prompt(
         )
 
     if mode == "self_check":
+        clean_q = strip_direct_answer_suffix(question)
         g_txt = format_grounding_evidence(grounding_entry)
         seg_txt = format_seg_evidence(seg_entry)
         return (
             "You are given image(s) with localized target masks (ROI-restricted SoM) and structured coordinate evidence.\n"
             f"Localized Coordinates (normalized [0, 1]):\n{g_txt}\n"
             f"Local Mask Summary:\n{seg_txt}\n\n"
-            f"Question:\n{question}\n\n"
-            "Silently select a tentative option. Identify the target, reference object and viewpoint in the question. "
-            "Check the decisive relation in the corresponding view. Image x increases rightward and y downward. "
-            "A box center alone cannot establish depth or world-frame direction. Mask numbers identify regions only. "
-            "Compare the strongest competing option against visible boundaries and scene context. "
-            "If a detection conflicts with visible evidence, rely on the image. Missing detections do not prove absence. "
-            "Revise only when the evidence supports it. Output only Final Answer: <Letter>."
+            f"Question:\n{clean_q}\n\n"
+            "Follow this 3-step anti-hallucination verification protocol:\n"
+            "Step 1 (Visual Grounding Check): Verify which objects and original visual cues (such as arrows, "
+            "trajectories, colored circles, or labeled points A-D) actually appear in the image, and confirm "
+            "the target and reference object in the correct view against the coordinates above. \n"
+            "Image x increases rightward and y downward. Box centers alone do not establish depth.\n"
+            "Step 2 (Consistency Verification): Draft a tentative choice, then explicitly check whether any part "
+            "of your reasoning relies on hallucinated objects or semi-transparent mask clutter. If a conflict exists, revise it.\n"
+            "Step 3 (Decision): Output your verified final choice as `Final Answer: <Letter>`."
         )
 
     raise ValueError(f"Unsupported ablation mode: {mode}")
