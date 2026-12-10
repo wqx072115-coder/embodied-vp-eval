@@ -18,6 +18,7 @@ import os
 import re
 import sys
 from pathlib import Path
+from shutil import copyfile
 from time import perf_counter
 from typing import Any, Dict, List, Tuple
 
@@ -36,6 +37,9 @@ from scripts.common.io_utils import (
     set_seed,
     write_json,
 )
+from scripts.grounding.box_ops import suppress_same_label
+from scripts.grounding.phrase_extraction import extract_improved_phrases
+from scripts.grounding.option_phrases import extract_option_aware_phrases
 
 # Common embodied / robotics scene keywords & stopwords for lightweight phrase extraction
 _STOPWORDS = {
@@ -88,17 +92,22 @@ def extract_query_phrases(question_text: str, max_phrases: int = 5) -> List[str]
     return phrases
 
 
-def _draw_boxes(image: Image.Image, detections: List[Dict[str, Any]]) -> Image.Image:
+def _draw_boxes(
+    image: Image.Image, detections: List[Dict[str, Any]], style: str = "original",
+) -> Image.Image:
     out = image.copy().convert("RGB")
     w, h = out.size
     draw = ImageDraw.Draw(out)
     colors = [(239, 68, 68), (37, 99, 235), (16, 185, 129), (245, 158, 11), (139, 92, 246)]
+    width = max(1, min(2, round(min(w, h) / 600))) if style == "low_clutter" else 3
 
     for idx, det in enumerate(detections):
         x1, y1, x2, y2 = det["bbox_xyxy_norm"]
         px1, py1, px2, py2 = int(x1 * w), int(y1 * h), int(x2 * w), int(y2 * h)
         color = colors[idx % len(colors)]
-        draw.rectangle([px1, py1, px2, py2], outline=color, width=3)
+        draw.rectangle([px1, py1, px2, py2], outline=color, width=width)
+        if style == "low_clutter":
+            continue
         tag = f"{det['label']} ({det['score']:.2f})"
         ty0 = max(0, py1 - 15)
         draw.rectangle([px1, ty0, min(w - 1, px1 + 7 * len(tag) + 6), ty0 + 15], fill=color)
@@ -129,16 +138,16 @@ def _save_top1_crop(
     return True
 
 
-def _load_grounding_dino(model_id: str):
+def _load_grounding_dino(model_id: str, revision: str | None = None):
     from huggingface_hub import try_to_load_from_cache
     from transformers import AutoModelForZeroShotObjectDetection, AutoProcessor
 
     device = "cuda"
     print(f"Loading GroundingDINO model: {model_id} on {device}")
-    processor = AutoProcessor.from_pretrained(model_id)
-    model = AutoModelForZeroShotObjectDetection.from_pretrained(model_id).to(device)
+    processor = AutoProcessor.from_pretrained(model_id, revision=revision)
+    model = AutoModelForZeroShotObjectDetection.from_pretrained(model_id, revision=revision).to(device)
     model.eval()
-    revision = getattr(model.config, "_commit_hash", None)
+    revision = getattr(model.config, "_commit_hash", None) or revision
     if revision is None and not Path(model_id).is_dir():
         config_path = try_to_load_from_cache(model_id, "config.json")
         if isinstance(config_path, str):
@@ -154,7 +163,6 @@ def _run_dino_single(
     phrases: List[str],
     box_threshold: float,
     text_threshold: float,
-    max_boxes: int,
 ) -> List[Dict[str, Any]]:
     import torch
 
@@ -207,7 +215,7 @@ def _run_dino_single(
             }
         )
     dets.sort(key=lambda d: d["score"], reverse=True)
-    return dets[:max_boxes]
+    return dets
 
 
 def main() -> None:
@@ -225,16 +233,22 @@ def main() -> None:
     parser.add_argument("--box_threshold", type=float, default=g_cfg["box_threshold"])
     parser.add_argument("--text_threshold", type=float, default=g_cfg["text_threshold"])
     parser.add_argument("--max_boxes", type=int, default=g_cfg["max_boxes_per_image"])
+    parser.add_argument("--nms_iou", type=float, help="Same-label suppression IoU before --max_boxes")
+    parser.add_argument("--render_style", choices=("original", "low_clutter"), default="original")
     parser.add_argument("--mock", action="store_true", help="Run offline mock grounding without GPU weights")
     parser.add_argument("--limit", type=int, help="Process at most this many selected questions")
     parser.add_argument("--question_ids", nargs="+", help="Select question IDs in frozen manifest order")
     parser.add_argument("--run_name", help="New directory under cache/grounding_runs")
+    parser.add_argument("--phrase_strategy", choices=("baseline", "improved", "option_aware"), default="baseline")
+    parser.add_argument("--model_revision", help="Pin the Hugging Face commit for the weights and processor")
     args = parser.parse_args()
 
     if (args.mock or args.limit is not None or args.question_ids) and args.run_name is None:
         parser.error("--mock, --limit and --question_ids require --run_name")
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
+    if args.nms_iou is not None and not 0 < args.nms_iou <= 1:
+        parser.error("--nms_iou must be in (0, 1]")
     if args.run_name is not None and not re.fullmatch(r"[A-Za-z0-9_-]+", args.run_name):
         parser.error("--run_name may only contain letters, digits, underscores and hyphens")
 
@@ -263,7 +277,17 @@ def main() -> None:
             parser.error(f"run output already exists: {output_dir}")
         out_json = output_dir / "grounding_boxes.json"
 
-    device = "mock"
+    if args.phrase_strategy == "option_aware":
+        phrases_by_id = {}
+        option_audit = {}
+        for sample in samples:
+            qid = sample["question_id"]
+            phrases_by_id[qid], option_audit[qid] = extract_option_aware_phrases(sample["question"])
+    else:
+        extract = extract_query_phrases if args.phrase_strategy == "baseline" else extract_improved_phrases
+        phrases_by_id = {sample["question_id"]: extract(sample["question"]) for sample in samples}
+    first = next((sample for sample in samples if phrases_by_id[sample["question_id"]]), None)
+    device = "mock" if args.mock else "cuda"
     model_info = None
     load_seconds = warmup_seconds = inference_seconds = render_seconds = 0.0
     seed = cfg["project"]["seed"]
@@ -284,9 +308,9 @@ def main() -> None:
         (output_dir / "boxed").mkdir(parents=True, exist_ok=True)
 
     pad_ratio = float(g_cfg.get("crop_padding_ratio", 0.12))
-    if not args.mock:
+    if not args.mock and first is not None:
         before = perf_counter()
-        processor, model, device, revision = _load_grounding_dino(args.model_id)
+        processor, model, device, revision = _load_grounding_dino(args.model_id, args.model_revision)
         torch.cuda.synchronize()
         load_seconds = perf_counter() - before
         model_info = {
@@ -299,13 +323,12 @@ def main() -> None:
             "parameter_device": str(next(model.parameters()).device),
             "gpu": torch.cuda.get_device_name(),
         }
-        first = samples[0]
         with Image.open(data_dir / first["image_paths"][0]) as source:
             warmup_image = source.convert("RGB")
         before = perf_counter()
         _run_dino_single(
-            processor, model, device, warmup_image, extract_query_phrases(first["question"]),
-            args.box_threshold, args.text_threshold, args.max_boxes,
+            processor, model, device, warmup_image, phrases_by_id[first["question_id"]],
+            args.box_threshold, args.text_threshold,
         )
         torch.cuda.synchronize()
         warmup_seconds = perf_counter() - before
@@ -314,24 +337,37 @@ def main() -> None:
     all_meta: Dict[str, Any] = {}
     sample_ids = []
     by_type: Dict[str, Dict[str, int]] = {}
+    skipped_images = []
+    nms_audit = []
+    image_inference_seconds: Dict[str, List[float | None]] = {}
 
     for sample in tqdm(samples, desc="Grounding"):
         qid = sample["question_id"]
-        phrases = extract_query_phrases(sample["question"])
+        phrases = phrases_by_id[qid]
+        image_inference_seconds[qid] = []
         img_entries: List[Dict[str, Any]] = []
         qtype = sample["question_type"]
         sample_ids.append({"question_id": qid, "question_type": qtype, "num_images": len(sample["image_paths"])})
         counts = by_type.setdefault(
-            qtype, dict(questions=0, images=0, detected_images=0, boxes=0, successful_crops=0),
+            qtype, dict(
+                questions=0, images=0, detected_images=0, boxes=0, successful_crops=0,
+                skipped_images=0, phrases=0,
+            ),
         )
         counts["questions"] += 1
+        counts["phrases"] += len(phrases)
 
         for img_idx, rel_img in enumerate(sample["image_paths"]):
             with Image.open(data_dir / rel_img) as source:
                 img = source.convert("RGB")
             w, h = img.size
 
-            if args.mock:
+            elapsed = None
+            if not phrases:
+                dets = []
+                counts["skipped_images"] += 1
+                skipped_images.append({"question_id": qid, "img_idx": img_idx, "reason": "no_localizable_phrases"})
+            elif args.mock:
                 dets = [
                     {"label": phrases[0], "score": 0.86, "bbox_xyxy_norm": [0.14, 0.23, 0.41, 0.65]},
                     {
@@ -339,7 +375,7 @@ def main() -> None:
                         "score": 0.74,
                         "bbox_xyxy_norm": [0.55, 0.34, 0.82, 0.70],
                     },
-                ][: args.max_boxes]
+                ]
             else:
                 torch.cuda.synchronize()
                 before = perf_counter()
@@ -351,14 +387,29 @@ def main() -> None:
                     phrases,
                     args.box_threshold,
                     args.text_threshold,
-                    args.max_boxes,
                 )
                 torch.cuda.synchronize()
-                inference_seconds += perf_counter() - before
+                elapsed = perf_counter() - before
+                inference_seconds += elapsed
+            image_inference_seconds[qid].append(elapsed)
 
+            if args.nms_iou is not None and phrases:
+                kept, removed = suppress_same_label(dets, args.nms_iou)
+                nms_audit.append({
+                    "question_id": qid,
+                    "img_idx": img_idx,
+                    "candidates_before": dets,
+                    "candidates_after_nms": kept,
+                    "removed": removed,
+                })
+                dets = kept
+            dets = dets[: args.max_boxes]
             before = perf_counter()
             boxed_abs = output_dir / "boxed" / f"{qid}_{img_idx}.jpg"
-            _draw_boxes(img, dets).save(boxed_abs, format="JPEG", quality=88)
+            if dets:
+                _draw_boxes(img, dets, args.render_style).save(boxed_abs, format="JPEG", quality=88)
+            else:
+                copyfile(data_dir / rel_img, boxed_abs)
 
             crop_abs = output_dir / "crops" / f"{qid}_{img_idx}_top1.jpg"
             has_crop = _save_top1_crop(img, dets, crop_abs, pad_ratio=pad_ratio)
@@ -387,6 +438,7 @@ def main() -> None:
     n_images = totals["images"]
     n_detected = totals["detected_images"]
     n_crops = totals["successful_crops"]
+    n_attempted = n_images - totals["skipped_images"]
     summary = {
         "run_name": args.run_name,
         "mock": args.mock,
@@ -394,10 +446,14 @@ def main() -> None:
         "model": model_info,
         "config": {
             "model_id": args.model_id,
+            "model_revision": args.model_revision,
+            "phrase_strategy": args.phrase_strategy,
             "seed": seed,
             "box_threshold": args.box_threshold,
             "text_threshold": args.text_threshold,
             "max_boxes": args.max_boxes,
+            "nms_iou": args.nms_iou,
+            "render_style": args.render_style,
             "crop_padding_ratio": pad_ratio,
             "limit": args.limit,
             "question_ids": args.question_ids,
@@ -406,21 +462,29 @@ def main() -> None:
         **totals,
         "undetected_images": n_images - n_detected,
         "detection_rate": n_detected / n_images,
+        "detection_rate_attempted": n_detected / n_attempted if n_attempted else None,
+        "skipped_image_details": skipped_images,
+        "image_inference_seconds": image_inference_seconds,
         "mean_boxes_per_image": totals["boxes"] / n_images,
         "crop_rate_per_image": n_crops / n_images,
         "crop_success_rate_when_detected": n_crops / n_detected if n_detected else None,
         "by_question_type": by_type,
         "timing_seconds": {
-            "model_load": load_seconds if not args.mock else None,
-            "warmup": warmup_seconds if not args.mock else None,
+            "model_load": load_seconds if model_info else None,
+            "warmup": warmup_seconds if model_info else None,
             "inference_total": inference_seconds if not args.mock else None,
             "inference_per_image": inference_seconds / n_images if not args.mock else None,
+            "inference_per_attempted_image": inference_seconds / n_attempted if model_info else None,
             "render_total": render_seconds,
             "end_to_end": perf_counter() - started,
         },
         "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated() if not args.mock else None,
         "cuda_peak_reserved_bytes": torch.cuda.max_memory_reserved() if not args.mock else None,
     }
+    if args.phrase_strategy == "option_aware":
+        write_json(output_dir / "option_phrase_audit.json", option_audit)
+    if args.nms_iou is not None:
+        write_json(output_dir / "nms_audit.json", nms_audit)
     write_json(output_dir / "summary.json", summary)
     print(f"Saved grounding boxes metadata to {out_json}")
     print(f"Boxed/cropped images and run statistics saved under {output_dir}")

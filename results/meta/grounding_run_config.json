@@ -1,0 +1,43 @@
+{
+  "config": {
+    "model_id": "IDEA-Research/grounding-dino-tiny",
+    "model_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "phrase_strategy": "option_aware",
+    "seed": 42,
+    "box_threshold": 0.3,
+    "text_threshold": 0.25,
+    "max_boxes": 5,
+    "nms_iou": 0.8,
+    "render_style": "low_clutter",
+    "crop_padding_ratio": 0.12,
+    "limit": null,
+    "question_ids": null,
+    "manifest_sha256": "657dfe62eda1a44f994565a86196d0871ed84ec43d8fd00d6df7820f3c5c8f75"
+  },
+  "model": {
+    "id": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "model_class": "GroundingDinoForObjectDetection",
+    "transformers_version": "5.20.2",
+    "torch_version": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "parameter_device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "device": "cuda",
+  "mock": false,
+  "environment": {
+    "torch": "2.7.1+cu118",
+    "transformers": "5.20.2",
+    "pillow": "12.3.0",
+    "huggingface-hub": "2.6.0",
+    "python": "3.10.22",
+    "cuda_runtime": "11.8"
+  },
+  "outputs": {
+    "boxes": "results/meta/grounding_boxes.json",
+    "boxed_under_proj_data_dir": "cache/grounding/boxed",
+    "crops_under_proj_data_dir": "cache/grounding/crops"
+  },
+  "grounding_boxes_sha256": "b5636065f4ac2be1388be45e91a84281010aa770f528d0edcdae6b5d52d686cc"
+}
