@@ -1,0 +1,46 @@
+{
+  "gpu": {
+    "gpu_name": "NVIDIA L4",
+    "vram_gb": 22.03,
+    "bf16": true
+  },
+  "grounding_render": {
+    "drawn": 318,
+    "raw_copied": 44,
+    "crops": 318
+  },
+  "seg_render": {
+    "verified_mode_images": 1086,
+    "mismatches": 0
+  },
+  "local_som_dir_hash_before_exp4": "362files::5c0dc75d07109b114c39e2015e7ff8d9cb4e6dceedb223166d5a92d333ac63e7",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "max_pixels": 401408,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "seed": 42,
+  "runs": [
+    {
+      "label": "Exp-2 som_full (dense)",
+      "elapsed_sec": 183.2
+    },
+    {
+      "label": "Exp-3 grounding",
+      "elapsed_sec": 194.8
+    },
+    {
+      "label": "Exp-4 local_som",
+      "elapsed_sec": 215.3
+    },
+    {
+      "label": "Exp-5 self_check",
+      "elapsed_sec": 2847.7
+    },
+    {
+      "label": "Exp-2b som_sparse (control)",
+      "elapsed_sec": 179.5
+    }
+  ],
+  "local_som_dir_hash_before_exp5": "362files::5c0dc75d07109b114c39e2015e7ff8d9cb4e6dceedb223166d5a92d333ac63e7",
+  "total_elapsed_sec": 3913.0
+}

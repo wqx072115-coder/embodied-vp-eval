@@ -1,0 +1,2856 @@
+{
+  "model_tag": "qwen25-vl-7b",
+  "accuracy_by_mode": {
+    "raw": {
+      "total": 250,
+      "correct": 95,
+      "unknown": 0,
+      "accuracy": 38.0,
+      "by_question_type": {
+        "Action Reasoning": {
+          "count": 46,
+          "correct": 18,
+          "accuracy": 39.13
+        },
+        "Multi-view Reasoning": {
+          "count": 22,
+          "correct": 2,
+          "accuracy": 9.09
+        },
+        "Other": {
+          "count": 7,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "Pointing": {
+          "count": 22,
+          "correct": 11,
+          "accuracy": 50.0
+        },
+        "Spatial Reasoning": {
+          "count": 53,
+          "correct": 21,
+          "accuracy": 39.62
+        },
+        "State Estimation": {
+          "count": 35,
+          "correct": 19,
+          "accuracy": 54.29
+        },
+        "Task Reasoning": {
+          "count": 23,
+          "correct": 12,
+          "accuracy": 52.17
+        },
+        "Trajectory Reasoning": {
+          "count": 42,
+          "correct": 12,
+          "accuracy": 28.57
+        }
+      }
+    },
+    "som_full": {
+      "total": 250,
+      "correct": 98,
+      "unknown": 0,
+      "accuracy": 39.2,
+      "by_question_type": {
+        "Action Reasoning": {
+          "count": 46,
+          "correct": 18,
+          "accuracy": 39.13
+        },
+        "Multi-view Reasoning": {
+          "count": 22,
+          "correct": 4,
+          "accuracy": 18.18
+        },
+        "Other": {
+          "count": 7,
+          "correct": 1,
+          "accuracy": 14.29
+        },
+        "Pointing": {
+          "count": 22,
+          "correct": 6,
+          "accuracy": 27.27
+        },
+        "Spatial Reasoning": {
+          "count": 53,
+          "correct": 19,
+          "accuracy": 35.85
+        },
+        "State Estimation": {
+          "count": 35,
+          "correct": 19,
+          "accuracy": 54.29
+        },
+        "Task Reasoning": {
+          "count": 23,
+          "correct": 14,
+          "accuracy": 60.87
+        },
+        "Trajectory Reasoning": {
+          "count": 42,
+          "correct": 17,
+          "accuracy": 40.48
+        }
+      }
+    },
+    "grounding": {
+      "total": 250,
+      "correct": 92,
+      "unknown": 0,
+      "accuracy": 36.8,
+      "by_question_type": {
+        "Action Reasoning": {
+          "count": 46,
+          "correct": 14,
+          "accuracy": 30.43
+        },
+        "Multi-view Reasoning": {
+          "count": 22,
+          "correct": 2,
+          "accuracy": 9.09
+        },
+        "Other": {
+          "count": 7,
+          "correct": 1,
+          "accuracy": 14.29
+        },
+        "Pointing": {
+          "count": 22,
+          "correct": 9,
+          "accuracy": 40.91
+        },
+        "Spatial Reasoning": {
+          "count": 53,
+          "correct": 19,
+          "accuracy": 35.85
+        },
+        "State Estimation": {
+          "count": 35,
+          "correct": 17,
+          "accuracy": 48.57
+        },
+        "Task Reasoning": {
+          "count": 23,
+          "correct": 16,
+          "accuracy": 69.57
+        },
+        "Trajectory Reasoning": {
+          "count": 42,
+          "correct": 14,
+          "accuracy": 33.33
+        }
+      }
+    },
+    "local_som": {
+      "total": 250,
+      "correct": 91,
+      "unknown": 0,
+      "accuracy": 36.4,
+      "by_question_type": {
+        "Action Reasoning": {
+          "count": 46,
+          "correct": 15,
+          "accuracy": 32.61
+        },
+        "Multi-view Reasoning": {
+          "count": 22,
+          "correct": 1,
+          "accuracy": 4.55
+        },
+        "Other": {
+          "count": 7,
+          "correct": 1,
+          "accuracy": 14.29
+        },
+        "Pointing": {
+          "count": 22,
+          "correct": 8,
+          "accuracy": 36.36
+        },
+        "Spatial Reasoning": {
+          "count": 53,
+          "correct": 21,
+          "accuracy": 39.62
+        },
+        "State Estimation": {
+          "count": 35,
+          "correct": 16,
+          "accuracy": 45.71
+        },
+        "Task Reasoning": {
+          "count": 23,
+          "correct": 12,
+          "accuracy": 52.17
+        },
+        "Trajectory Reasoning": {
+          "count": 42,
+          "correct": 17,
+          "accuracy": 40.48
+        }
+      }
+    },
+    "self_check": {
+      "total": 250,
+      "correct": 87,
+      "unknown": 9,
+      "accuracy": 34.8,
+      "by_question_type": {
+        "Action Reasoning": {
+          "count": 46,
+          "correct": 17,
+          "accuracy": 36.96
+        },
+        "Multi-view Reasoning": {
+          "count": 22,
+          "correct": 3,
+          "accuracy": 13.64
+        },
+        "Other": {
+          "count": 7,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "Pointing": {
+          "count": 22,
+          "correct": 5,
+          "accuracy": 22.73
+        },
+        "Spatial Reasoning": {
+          "count": 53,
+          "correct": 18,
+          "accuracy": 33.96
+        },
+        "State Estimation": {
+          "count": 35,
+          "correct": 14,
+          "accuracy": 40.0
+        },
+        "Task Reasoning": {
+          "count": 23,
+          "correct": 9,
+          "accuracy": 39.13
+        },
+        "Trajectory Reasoning": {
+          "count": 42,
+          "correct": 21,
+          "accuracy": 50.0
+        }
+      }
+    }
+  },
+  "vs_raw_transfer": {
+    "som_full": {
+      "common_samples": 250,
+      "both_right": 67,
+      "both_wrong": 124,
+      "positive_transfer_count": 31,
+      "negative_transfer_count": 28,
+      "positive_transfer_rate_pct": 12.4,
+      "negative_transfer_rate_pct": 11.2,
+      "corruption_ratio_on_base_right_pct": 29.47,
+      "recovery_ratio_on_base_wrong_pct": 20.0,
+      "net_gain_pct": 1.2,
+      "positive_ids": [
+        "ERQA_111",
+        "ERQA_117",
+        "ERQA_118",
+        "ERQA_128",
+        "ERQA_165",
+        "ERQA_167",
+        "ERQA_174",
+        "ERQA_191",
+        "ERQA_205",
+        "ERQA_21",
+        "ERQA_212",
+        "ERQA_218",
+        "ERQA_244",
+        "ERQA_294",
+        "ERQA_303",
+        "ERQA_305",
+        "ERQA_320",
+        "ERQA_322",
+        "ERQA_334",
+        "ERQA_350",
+        "ERQA_363",
+        "ERQA_378",
+        "ERQA_39",
+        "ERQA_44",
+        "ERQA_55",
+        "ERQA_58",
+        "ERQA_63",
+        "ERQA_77",
+        "ERQA_79",
+        "ERQA_86",
+        "ERQA_88"
+      ],
+      "negative_ids": [
+        "ERQA_13",
+        "ERQA_146",
+        "ERQA_164",
+        "ERQA_18",
+        "ERQA_180",
+        "ERQA_241",
+        "ERQA_260",
+        "ERQA_261",
+        "ERQA_263",
+        "ERQA_274",
+        "ERQA_286",
+        "ERQA_291",
+        "ERQA_296",
+        "ERQA_304",
+        "ERQA_306",
+        "ERQA_314",
+        "ERQA_358",
+        "ERQA_361",
+        "ERQA_364",
+        "ERQA_37",
+        "ERQA_372",
+        "ERQA_391",
+        "ERQA_395",
+        "ERQA_40",
+        "ERQA_64",
+        "ERQA_67",
+        "ERQA_85",
+        "ERQA_94"
+      ]
+    },
+    "grounding": {
+      "common_samples": 250,
+      "both_right": 68,
+      "both_wrong": 131,
+      "positive_transfer_count": 24,
+      "negative_transfer_count": 27,
+      "positive_transfer_rate_pct": 9.6,
+      "negative_transfer_rate_pct": 10.8,
+      "corruption_ratio_on_base_right_pct": 28.42,
+      "recovery_ratio_on_base_wrong_pct": 15.48,
+      "net_gain_pct": -1.2,
+      "positive_ids": [
+        "ERQA_110",
+        "ERQA_118",
+        "ERQA_134",
+        "ERQA_163",
+        "ERQA_165",
+        "ERQA_191",
+        "ERQA_198",
+        "ERQA_202",
+        "ERQA_279",
+        "ERQA_294",
+        "ERQA_303",
+        "ERQA_313",
+        "ERQA_320",
+        "ERQA_322",
+        "ERQA_323",
+        "ERQA_341",
+        "ERQA_343",
+        "ERQA_345",
+        "ERQA_350",
+        "ERQA_363",
+        "ERQA_365",
+        "ERQA_368",
+        "ERQA_58",
+        "ERQA_76"
+      ],
+      "negative_ids": [
+        "ERQA_13",
+        "ERQA_154",
+        "ERQA_16",
+        "ERQA_164",
+        "ERQA_173",
+        "ERQA_18",
+        "ERQA_229",
+        "ERQA_239",
+        "ERQA_241",
+        "ERQA_258",
+        "ERQA_276",
+        "ERQA_286",
+        "ERQA_29",
+        "ERQA_291",
+        "ERQA_304",
+        "ERQA_306",
+        "ERQA_32",
+        "ERQA_33",
+        "ERQA_361",
+        "ERQA_37",
+        "ERQA_372",
+        "ERQA_377",
+        "ERQA_380",
+        "ERQA_395",
+        "ERQA_40",
+        "ERQA_64",
+        "ERQA_67"
+      ]
+    },
+    "local_som": {
+      "common_samples": 250,
+      "both_right": 63,
+      "both_wrong": 127,
+      "positive_transfer_count": 28,
+      "negative_transfer_count": 32,
+      "positive_transfer_rate_pct": 11.2,
+      "negative_transfer_rate_pct": 12.8,
+      "corruption_ratio_on_base_right_pct": 33.68,
+      "recovery_ratio_on_base_wrong_pct": 18.06,
+      "net_gain_pct": -1.6,
+      "positive_ids": [
+        "ERQA_110",
+        "ERQA_117",
+        "ERQA_118",
+        "ERQA_134",
+        "ERQA_165",
+        "ERQA_191",
+        "ERQA_202",
+        "ERQA_205",
+        "ERQA_212",
+        "ERQA_216",
+        "ERQA_279",
+        "ERQA_289",
+        "ERQA_303",
+        "ERQA_305",
+        "ERQA_315",
+        "ERQA_320",
+        "ERQA_322",
+        "ERQA_323",
+        "ERQA_334",
+        "ERQA_350",
+        "ERQA_366",
+        "ERQA_369",
+        "ERQA_378",
+        "ERQA_44",
+        "ERQA_51",
+        "ERQA_58",
+        "ERQA_76",
+        "ERQA_79"
+      ],
+      "negative_ids": [
+        "ERQA_13",
+        "ERQA_146",
+        "ERQA_154",
+        "ERQA_16",
+        "ERQA_164",
+        "ERQA_173",
+        "ERQA_177",
+        "ERQA_18",
+        "ERQA_180",
+        "ERQA_210",
+        "ERQA_229",
+        "ERQA_238",
+        "ERQA_241",
+        "ERQA_258",
+        "ERQA_260",
+        "ERQA_276",
+        "ERQA_291",
+        "ERQA_304",
+        "ERQA_306",
+        "ERQA_311",
+        "ERQA_32",
+        "ERQA_33",
+        "ERQA_358",
+        "ERQA_361",
+        "ERQA_364",
+        "ERQA_37",
+        "ERQA_377",
+        "ERQA_391",
+        "ERQA_395",
+        "ERQA_64",
+        "ERQA_90",
+        "ERQA_94"
+      ]
+    },
+    "self_check": {
+      "common_samples": 250,
+      "both_right": 50,
+      "both_wrong": 118,
+      "positive_transfer_count": 37,
+      "negative_transfer_count": 45,
+      "positive_transfer_rate_pct": 14.8,
+      "negative_transfer_rate_pct": 18.0,
+      "corruption_ratio_on_base_right_pct": 47.37,
+      "recovery_ratio_on_base_wrong_pct": 23.87,
+      "net_gain_pct": -3.2,
+      "positive_ids": [
+        "ERQA_110",
+        "ERQA_126",
+        "ERQA_15",
+        "ERQA_155",
+        "ERQA_163",
+        "ERQA_165",
+        "ERQA_183",
+        "ERQA_191",
+        "ERQA_202",
+        "ERQA_207",
+        "ERQA_212",
+        "ERQA_218",
+        "ERQA_227",
+        "ERQA_244",
+        "ERQA_248",
+        "ERQA_271",
+        "ERQA_281",
+        "ERQA_289",
+        "ERQA_294",
+        "ERQA_298",
+        "ERQA_302",
+        "ERQA_303",
+        "ERQA_305",
+        "ERQA_315",
+        "ERQA_341",
+        "ERQA_345",
+        "ERQA_349",
+        "ERQA_350",
+        "ERQA_369",
+        "ERQA_378",
+        "ERQA_44",
+        "ERQA_55",
+        "ERQA_61",
+        "ERQA_69",
+        "ERQA_79",
+        "ERQA_80",
+        "ERQA_88"
+      ],
+      "negative_ids": [
+        "ERQA_102",
+        "ERQA_12",
+        "ERQA_120",
+        "ERQA_146",
+        "ERQA_154",
+        "ERQA_164",
+        "ERQA_173",
+        "ERQA_18",
+        "ERQA_192",
+        "ERQA_210",
+        "ERQA_217",
+        "ERQA_228",
+        "ERQA_229",
+        "ERQA_236",
+        "ERQA_239",
+        "ERQA_24",
+        "ERQA_241",
+        "ERQA_242",
+        "ERQA_258",
+        "ERQA_263",
+        "ERQA_29",
+        "ERQA_291",
+        "ERQA_296",
+        "ERQA_304",
+        "ERQA_306",
+        "ERQA_311",
+        "ERQA_319",
+        "ERQA_32",
+        "ERQA_351",
+        "ERQA_354",
+        "ERQA_361",
+        "ERQA_364",
+        "ERQA_37",
+        "ERQA_373",
+        "ERQA_377",
+        "ERQA_40",
+        "ERQA_47",
+        "ERQA_64",
+        "ERQA_66",
+        "ERQA_67",
+        "ERQA_7",
+        "ERQA_8",
+        "ERQA_89",
+        "ERQA_90",
+        "ERQA_94"
+      ]
+    }
+  },
+  "som_full_to_local_recovery": {
+    "common_samples": 250,
+    "both_right": 69,
+    "both_wrong": 130,
+    "positive_transfer_count": 22,
+    "negative_transfer_count": 29,
+    "positive_transfer_rate_pct": 8.8,
+    "negative_transfer_rate_pct": 11.6,
+    "corruption_ratio_on_base_right_pct": 29.59,
+    "recovery_ratio_on_base_wrong_pct": 14.47,
+    "net_gain_pct": -2.8,
+    "positive_ids": [
+      "ERQA_110",
+      "ERQA_134",
+      "ERQA_202",
+      "ERQA_216",
+      "ERQA_261",
+      "ERQA_263",
+      "ERQA_274",
+      "ERQA_279",
+      "ERQA_286",
+      "ERQA_289",
+      "ERQA_296",
+      "ERQA_314",
+      "ERQA_315",
+      "ERQA_323",
+      "ERQA_366",
+      "ERQA_369",
+      "ERQA_372",
+      "ERQA_40",
+      "ERQA_51",
+      "ERQA_67",
+      "ERQA_76",
+      "ERQA_85"
+    ],
+    "negative_ids": [
+      "ERQA_111",
+      "ERQA_128",
+      "ERQA_154",
+      "ERQA_16",
+      "ERQA_167",
+      "ERQA_173",
+      "ERQA_174",
+      "ERQA_177",
+      "ERQA_21",
+      "ERQA_210",
+      "ERQA_218",
+      "ERQA_229",
+      "ERQA_238",
+      "ERQA_244",
+      "ERQA_258",
+      "ERQA_276",
+      "ERQA_294",
+      "ERQA_311",
+      "ERQA_32",
+      "ERQA_33",
+      "ERQA_363",
+      "ERQA_377",
+      "ERQA_39",
+      "ERQA_55",
+      "ERQA_63",
+      "ERQA_77",
+      "ERQA_86",
+      "ERQA_88",
+      "ERQA_90"
+    ]
+  },
+  "golden_case_ids": {
+    "overload_hallucination_then_recovered": [
+      "ERQA_13",
+      "ERQA_180",
+      "ERQA_260",
+      "ERQA_261",
+      "ERQA_274",
+      "ERQA_286",
+      "ERQA_314",
+      "ERQA_358",
+      "ERQA_372",
+      "ERQA_391"
+    ],
+    "baseline_wrong_then_recovered": [
+      "ERQA_110",
+      "ERQA_126",
+      "ERQA_15",
+      "ERQA_155",
+      "ERQA_163",
+      "ERQA_165",
+      "ERQA_183",
+      "ERQA_191",
+      "ERQA_202",
+      "ERQA_207"
+    ]
+  },
+  "missing_modes": [],
+  "local_som_to_self_check": {
+    "common_samples": 250,
+    "both_right": 53,
+    "both_wrong": 125,
+    "positive_transfer_count": 34,
+    "negative_transfer_count": 38,
+    "positive_transfer_rate_pct": 13.6,
+    "negative_transfer_rate_pct": 15.2,
+    "corruption_ratio_on_base_right_pct": 41.76,
+    "recovery_ratio_on_base_wrong_pct": 21.38,
+    "net_gain_pct": -1.6,
+    "positive_ids": [
+      "ERQA_126",
+      "ERQA_13",
+      "ERQA_15",
+      "ERQA_155",
+      "ERQA_16",
+      "ERQA_163",
+      "ERQA_177",
+      "ERQA_180",
+      "ERQA_183",
+      "ERQA_207",
+      "ERQA_218",
+      "ERQA_227",
+      "ERQA_238",
+      "ERQA_244",
+      "ERQA_248",
+      "ERQA_260",
+      "ERQA_271",
+      "ERQA_276",
+      "ERQA_281",
+      "ERQA_294",
+      "ERQA_298",
+      "ERQA_302",
+      "ERQA_33",
+      "ERQA_341",
+      "ERQA_345",
+      "ERQA_349",
+      "ERQA_358",
+      "ERQA_391",
+      "ERQA_395",
+      "ERQA_55",
+      "ERQA_61",
+      "ERQA_69",
+      "ERQA_80",
+      "ERQA_88"
+    ],
+    "negative_ids": [
+      "ERQA_102",
+      "ERQA_117",
+      "ERQA_118",
+      "ERQA_12",
+      "ERQA_120",
+      "ERQA_134",
+      "ERQA_192",
+      "ERQA_205",
+      "ERQA_216",
+      "ERQA_217",
+      "ERQA_228",
+      "ERQA_236",
+      "ERQA_239",
+      "ERQA_24",
+      "ERQA_242",
+      "ERQA_263",
+      "ERQA_279",
+      "ERQA_29",
+      "ERQA_296",
+      "ERQA_319",
+      "ERQA_320",
+      "ERQA_322",
+      "ERQA_323",
+      "ERQA_334",
+      "ERQA_351",
+      "ERQA_354",
+      "ERQA_366",
+      "ERQA_373",
+      "ERQA_40",
+      "ERQA_47",
+      "ERQA_51",
+      "ERQA_58",
+      "ERQA_66",
+      "ERQA_67",
+      "ERQA_7",
+      "ERQA_76",
+      "ERQA_8",
+      "ERQA_89"
+    ]
+  },
+  "case_evidence": {
+    "ERQA_110": {
+      "raw": {
+        "question_id": "ERQA_110",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.74
+      },
+      "som_full": {
+        "question_id": "ERQA_110",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.769
+      },
+      "grounding": {
+        "question_id": "ERQA_110",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.821
+      },
+      "local_som": {
+        "question_id": "ERQA_110",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.87
+      },
+      "self_check": {
+        "question_id": "ERQA_110",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Let's analyze each image step by step:\n\n1. **Image 1**: The hand is positioned at the top of the can, indicating a top-down grip rather than a side grip.\n2. **Image 2**: The hand is positioned on the side of the can, suggesting a side grip.\n3. **Image 3**: The hand is also positioned on the side of the can, indicating a side grip.\n4. **Image 4**: The hand is positioned at the top of the can again, indicating a top-down grip.\n\nBased on the analysis, the images that show grasping the soda can from the side are Image 2 and Image 3.\n\nFinal Answer: C",
+        "latency_sec": 9.281
+      }
+    },
+    "ERQA_126": {
+      "raw": {
+        "question_id": "ERQA_126",
+        "question_type": "Multi-view Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.417
+      },
+      "som_full": {
+        "question_id": "ERQA_126",
+        "question_type": "Multi-view Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C",
+        "latency_sec": 0.433
+      },
+      "grounding": {
+        "question_id": "ERQA_126",
+        "question_type": "Multi-view Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C",
+        "latency_sec": 0.436
+      },
+      "local_som": {
+        "question_id": "ERQA_126",
+        "question_type": "Multi-view Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "Final Answer: C",
+        "latency_sec": 0.633
+      },
+      "self_check": {
+        "question_id": "ERQA_126",
+        "question_type": "Multi-view Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Let's analyze the images step by step:\n\n### Step 1: Visual Grounding Check\n- In the first image, there are four colored circles (red, blue, green, and yellow) on the table.\n- In the second image, there are wooden blocks on the table, but no colored circles are visible.\n\n### Step 2: Consistency Verification\n- The task is to identify which circle in the first image corresponds to the object picked up in the second image.\n- Since there are no colored circles in the second image, we need to consider if the circles in the first image could be related to the wooden blocks in the second image.\n- The circles in the first image are static and do not move, while the wooden blocks in the second image are being manipulated.\n\n### Step 3: Decision\n- Given that the circles in the first image are static and do not correspond to the wooden blocks in the second image, none of the circles can be directly linked to the object picked up in the second image.\n- Therefore, there is no valid correspondence between the circles in the first image and the object picked up in the second image.\n\nFinal Answer: N/A",
+        "latency_sec": 14.684
+      }
+    },
+    "ERQA_13": {
+      "raw": {
+        "question_id": "ERQA_13",
+        "question_type": "Pointing",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.282
+      },
+      "som_full": {
+        "question_id": "ERQA_13",
+        "question_type": "Pointing",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.571
+      },
+      "grounding": {
+        "question_id": "ERQA_13",
+        "question_type": "Pointing",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.308
+      },
+      "local_som": {
+        "question_id": "ERQA_13",
+        "question_type": "Pointing",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.615
+      },
+      "self_check": {
+        "question_id": "ERQA_13",
+        "question_type": "Pointing",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Step 1: The image contains a guitar capo, a tray, and various other items. The capo is located at the bottom left of the image, and there are no visible springs or strings that would indicate the presence of a guitar. The labeled points A-D do not correspond to any specific object in the image.\n\nStep 2: Since there is no visible guitar or spring in the image, and the labeled points A-D do not correspond to any object, it is impossible to determine which point corresponds to the spring of the guitar capo.\n\nStep 3: Given the lack of relevant information in the image, I cannot provide a valid answer based on the provided choices.\n\nFinal Answer: N/A",
+        "latency_sec": 8.874
+      }
+    },
+    "ERQA_146": {
+      "raw": {
+        "question_id": "ERQA_146",
+        "question_type": "Multi-view Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.709
+      },
+      "som_full": {
+        "question_id": "ERQA_146",
+        "question_type": "Multi-view Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 1.023
+      },
+      "grounding": {
+        "question_id": "ERQA_146",
+        "question_type": "Multi-view Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 1.098
+      },
+      "local_som": {
+        "question_id": "ERQA_146",
+        "question_type": "Multi-view Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 1.129
+      },
+      "self_check": {
+        "question_id": "ERQA_146",
+        "question_type": "Multi-view Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1: In the second image, there is no visible object at the point [452 14]. The closest object to that point appears to be a part of a staircase, but it is mostly outside the frame. There are no visible pillows, backpacks, or people in that area.\n\nStep 2: The point [452 14] is very close to the edge of the image, and there is no clear indication of any object being present there. The closest object is the staircase, but it is not a suitable match for the given choices.\n\nStep 3: Given the analysis, none of the provided options (A. suitcase, B. person, C. pillow, D. backpack) can be confirmed as being located at the specified point in the second image.\n\nFinal Answer: N/A",
+        "latency_sec": 11.067
+      }
+    },
+    "ERQA_15": {
+      "raw": {
+        "question_id": "ERQA_15",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D",
+        "latency_sec": 0.285
+      },
+      "som_full": {
+        "question_id": "ERQA_15",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.572
+      },
+      "grounding": {
+        "question_id": "ERQA_15",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.629
+      },
+      "local_som": {
+        "question_id": "ERQA_15",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.635
+      },
+      "self_check": {
+        "question_id": "ERQA_15",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check):\n- The image shows a robot arm with a gripper attempting to open a cap.\n- There are arrows pointing towards the cap, indicating potential movement directions.\n- The arrows are labeled with numbers, and we need to identify which arrow corresponds to the correct movement direction for opening the cap.\n\nStep 2 (Consistency Verification):\n- The robot's gripper is positioned near the cap, suggesting that the gripper needs to move closer to the cap to open it.\n- Arrows 1, 3, 6, and 9 are visible in the image.\n- Arrow 1 points directly at the cap, which aligns with the goal of opening the cap.\n- Arrows 3, 6, and 9 point away from the cap, which would not help in opening it.\n\nStep 3 (Decision):\nThe gripper should move in the direction indicated by Arrow 1 to open the cap.\n\nFinal Answer: A",
+        "latency_sec": 12.204
+      }
+    },
+    "ERQA_155": {
+      "raw": {
+        "question_id": "ERQA_155",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "Final Answer: B",
+        "latency_sec": 0.612
+      },
+      "som_full": {
+        "question_id": "ERQA_155",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.746
+      },
+      "grounding": {
+        "question_id": "ERQA_155",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "Final Answer: C",
+        "latency_sec": 0.669
+      },
+      "local_som": {
+        "question_id": "ERQA_155",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.779
+      },
+      "self_check": {
+        "question_id": "ERQA_155",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a robotic gripper at the bottom left, a power strip with a charger plugged into it, and several colored trajectories overlaid on the screen. The trajectories are distinct and do not appear to be semi-transparent or hallucinated. The trajectories are positioned around the power strip and the charger, suggesting they guide the robotic gripper's movements.\n\nStep 2 (Consistency Verification): The trajectories are consistent with the task of unplugging the charger. The orange trajectory appears to lead directly towards the charger, while the red, purple, and yellow trajectories seem to guide the gripper towards different areas, possibly indicating alternative paths or potential obstacles. However, none of these trajectories seem to directly indicate the path for unplugging the charger and placing it to the right.\n\nStep 3 (Decision): Based on the visual grounding check and consistency verification, the orange trajectory seems most aligned with the task of unplugging the charger and placing it to the right.\n\nFinal Answer: A",
+        "latency_sec": 12.698
+      }
+    },
+    "ERQA_163": {
+      "raw": {
+        "question_id": "ERQA_163",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C",
+        "latency_sec": 0.36
+      },
+      "som_full": {
+        "question_id": "ERQA_163",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D",
+        "latency_sec": 0.379
+      },
+      "grounding": {
+        "question_id": "ERQA_163",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.682
+      },
+      "local_som": {
+        "question_id": "ERQA_163",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.702
+      },
+      "self_check": {
+        "question_id": "ERQA_163",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image contains two hands, a box with a label, and three arrows pointing towards the box corners. The arrows are colored blue, green, and light blue. The hands are positioned at the top left and right of the image, suggesting they might be interacting with the box. The arrows seem to indicate the direction of movement if the hands were to let go.\n\nStep 2 (Consistency Verification): The image does not contain any pink arrows, so we can rule out option D. The light blue arrow is not pointing towards a box corner but rather seems to be pointing away from the box. The green arrow is pointing towards one of the box corners, which aligns with the trajectory of a box corner if the hands were to let go. The blue arrow is pointing towards another box corner, which also aligns with the trajectory of a box corner if the hands were to let go.\n\nStep 3 (Decision): Based on the analysis, the green arrow shows the best approximation of a box corner's trajectory if the hands were to let go.\n\nFinal Answer: A",
+        "latency_sec": 13.86
+      }
+    },
+    "ERQA_164": {
+      "raw": {
+        "question_id": "ERQA_164",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.708
+      },
+      "som_full": {
+        "question_id": "ERQA_164",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.714
+      },
+      "grounding": {
+        "question_id": "ERQA_164",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 1.093
+      },
+      "local_som": {
+        "question_id": "ERQA_164",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 1.1
+      },
+      "self_check": {
+        "question_id": "ERQA_164",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "To determine how someone standing below the circular light on the ceiling reaches the camera's position, let's analyze the image step by step:\n\n1. **Identify the Circular Light**: The circular light is located at the top of the image, near the center. It is a prominent feature in both images.\n\n2. **Determine the Camera Position**: The camera appears to be positioned at the bottom right corner of the image, looking upwards towards the circular light.\n\n3. **Analyze the Path**:\n   - **Option A**: Go left, down the stairs and then turn right.\n     - There are no visible stairs leading left from the circular light.\n   - **Option B**: Go right, down the stairs and then turn left.\n     - There are no visible stairs leading right from the circular light.\n   - **Option C**: Go right, down the stairs and then turn right.\n     - There are no visible stairs leading right from the circular light.\n   - **Option D**: Go straight down.\n     - This would involve moving directly downwards from the circular light, which is not possible since the circular light is above the person.\n\nGiven the analysis, none of the options seem feasible based on the visual information provided. However, if we consider the most logical path",
+        "latency_sec": 16.228
+      }
+    },
+    "ERQA_165": {
+      "raw": {
+        "question_id": "ERQA_165",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.435
+      },
+      "som_full": {
+        "question_id": "ERQA_165",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.743
+      },
+      "grounding": {
+        "question_id": "ERQA_165",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.772
+      },
+      "local_som": {
+        "question_id": "ERQA_165",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.767
+      },
+      "self_check": {
+        "question_id": "ERQA_165",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a hand holding a wrench and a screw. There are two arrows, one blue and one green, indicating directions for rotation. The blue arrow is pointing clockwise, and the green arrow is pointing counterclockwise. The wrench is being used to tighten the screw, which typically requires a clockwise rotation.\n\nStep 2 (Consistency Verification): The blue arrow is consistent with the action of tightening a screw, as tightening usually involves a clockwise motion. The green arrow, however, would indicate loosening the screw, which is not the intended action here.\n\nStep 3 (Decision): Based on the visual cues and the typical mechanics of screw tightening, the correct direction is indicated by the blue arrow.\n\nFinal Answer: A",
+        "latency_sec": 9.766
+      }
+    },
+    "ERQA_18": {
+      "raw": {
+        "question_id": "ERQA_18",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.286
+      },
+      "som_full": {
+        "question_id": "ERQA_18",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.572
+      },
+      "grounding": {
+        "question_id": "ERQA_18",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.539
+      },
+      "local_som": {
+        "question_id": "ERQA_18",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.663
+      },
+      "self_check": {
+        "question_id": "ERQA_18",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "Step 1: The image shows a faucet with arrows pointing in various directions. The hand is positioned near the faucet, and there are numbers around the faucet indicating possible actions. The arrows are connected to these numbers, suggesting potential movements for the hand.\n\nStep 2: The arrows are clearly visible and point towards different numbers, which correspond to the faucet handles. The hand is positioned near the faucet, and the arrows suggest the direction to move the hand to interact with the faucet. The numbers around the faucet handle are likely to be the control points for turning the faucet on or off.\n\nStep 3: Based on the visual cues, the arrow pointing towards number 3 seems to be the most direct path for the hand to reach the faucet handle. This aligns with the typical position of a faucet handle and the natural movement of a hand to turn it.\n\nFinal Answer: B",
+        "latency_sec": 10.939
+      }
+    },
+    "ERQA_180": {
+      "raw": {
+        "question_id": "ERQA_180",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.435
+      },
+      "som_full": {
+        "question_id": "ERQA_180",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.434
+      },
+      "grounding": {
+        "question_id": "ERQA_180",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.768
+      },
+      "local_som": {
+        "question_id": "ERQA_180",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.767
+      },
+      "self_check": {
+        "question_id": "ERQA_180",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check):\n- The wheel circled in light blue is located near the bottom left of the image.\n- The natural trajectory (blue arrow) starts from the top left, moves down, and then curves towards the bottom left, passing close to the wheel.\n- The other arrows (purple, green, red) do not align with the wheel's position or movement direction.\n\nStep 2 (Consistency Verification):\n- The blue arrow appears to be the most consistent with the wheel's position and movement direction, as it follows a path that would allow the suitcase to rotate and move under the bed while aligning with the bed frame.\n- There are no conflicting elements in the image that suggest the blue arrow is hallucinated or misleading.\n\nStep 3 (Decision):\nFinal Answer: D",
+        "latency_sec": 10.253
+      }
+    },
+    "ERQA_183": {
+      "raw": {
+        "question_id": "ERQA_183",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.399
+      },
+      "som_full": {
+        "question_id": "ERQA_183",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.435
+      },
+      "grounding": {
+        "question_id": "ERQA_183",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.438
+      },
+      "local_som": {
+        "question_id": "ERQA_183",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.74
+      },
+      "self_check": {
+        "question_id": "ERQA_183",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows a purple suitcase with a zipper partially unzipped. There are colored trajectories overlaid on the image: blue, purple, green, and red. The trajectories seem to indicate the path the zipper should take when closing the suitcase. The blue trajectory appears to be the most direct route from the top of the suitcase down towards the bottom, following the natural curve of the zipper.\n\nStep 2: Upon closer inspection, there are no hallucinations or semi-transparent mask clutters that would suggest a different trajectory. The trajectories are clearly defined and consistent with the physical structure of the suitcase.\n\nStep 3: Based on the visual cues and the trajectories, the zipper should follow the blue trajectory to begin zipping up the suitcase.\n\nFinal Answer: A",
+        "latency_sec": 9.745
+      }
+    },
+    "ERQA_191": {
+      "raw": {
+        "question_id": "ERQA_191",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C",
+        "latency_sec": 0.41
+      },
+      "som_full": {
+        "question_id": "ERQA_191",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.724
+      },
+      "grounding": {
+        "question_id": "ERQA_191",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.767
+      },
+      "local_som": {
+        "question_id": "ERQA_191",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.78
+      },
+      "self_check": {
+        "question_id": "ERQA_191",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows a pile of socks with various colors. The coordinates provided indicate the location of different socks within the pile. The center of the pile appears to be occupied by a purple sock, as indicated by the coordinates for sock number 4.\n\nStep 2: There are no hallucinations or semi-transparent mask clutter affecting the identification of the socks. The coordinates and the visual inspection align with the presence of a purple sock in the middle of the pile.\n\nStep 3: Based on the visual inspection and the coordinates, the sock in the middle of the pile is purple.\n\nFinal Answer: D",
+        "latency_sec": 7.834
+      }
+    },
+    "ERQA_202": {
+      "raw": {
+        "question_id": "ERQA_202",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.405
+      },
+      "som_full": {
+        "question_id": "ERQA_202",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.729
+      },
+      "grounding": {
+        "question_id": "ERQA_202",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.757
+      },
+      "local_som": {
+        "question_id": "ERQA_202",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.759
+      },
+      "self_check": {
+        "question_id": "ERQA_202",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows four hangers hanging on a rod. The hangers are colored pink, green, and blue. There are no arrows, trajectories, colored circles, or labeled points A-D present in the image. The hangers are already spaced apart, but there is an empty space to the left of the green hanger.\n\nStep 2 (Consistency Verification): The image does not provide any information about the color of the hanger that should be placed next. However, since the question asks for a specific color, we need to choose one from the given options. The hangers are already spaced apart, and there is an empty space to the left of the green hanger, which suggests that placing another hanger here would maintain the spacing.\n\nStep 3 (Decision): Based on the visual grounding check and consistency verification, the best choice is to place the new hanger in the empty space to the left of the green hanger, which corresponds to the green color.\n\nFinal Answer: D",
+        "latency_sec": 13.051
+      }
+    },
+    "ERQA_207": {
+      "raw": {
+        "question_id": "ERQA_207",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.305
+      },
+      "som_full": {
+        "question_id": "ERQA_207",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.599
+      },
+      "grounding": {
+        "question_id": "ERQA_207",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.685
+      },
+      "local_som": {
+        "question_id": "ERQA_207",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.692
+      },
+      "self_check": {
+        "question_id": "ERQA_207",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a hand interacting with two modules, one light blue and one black. There is a yellow arrow pointing upwards, a green arrow pointing to the right, and a red arrow pointing downwards. The light blue module is connected to the black module by a cable. The hand appears to be pulling the light blue module away from the black module.\n\nStep 2 (Consistency Verification): The yellow arrow is pointing upwards, suggesting that the light blue module should move upwards to disconnect from the black module. This aligns with the action being performed by the hand in the image.\n\nStep 3 (Decision): Based on the visual cues and the action being performed, the light blue module should move upwards to disconnect from the black module. Therefore, the correct motion direction is indicated by the yellow arrow.\n\nFinal Answer: C",
+        "latency_sec": 10.777
+      }
+    },
+    "ERQA_241": {
+      "raw": {
+        "question_id": "ERQA_241",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.467
+      },
+      "som_full": {
+        "question_id": "ERQA_241",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.485
+      },
+      "grounding": {
+        "question_id": "ERQA_241",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.494
+      },
+      "local_som": {
+        "question_id": "ERQA_241",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.796
+      },
+      "self_check": {
+        "question_id": "ERQA_241",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows 7 distinct pieces of food that appear to be chicken, arranged in a pan. Four pieces are aligned horizontally at the bottom, and three are scattered above them. The colors suggest varying levels of cooking, with the bottom pieces appearing more golden brown compared to the top ones, which have a lighter color.\n\nStep 2 (Consistency Verification): The image does not contain any arrows, trajectories, colored circles, or labeled points A-D. The localized coordinates refer to the pieces of chicken and the pan itself. The visual cues support the count of 7 pieces and their arrangement. The color variation supports the statement about the level of cooking.\n\nStep 3 (Decision): Based on the visual evidence, the statement that best describes the scene is: \"There are 7 pieces of chicken in a pan. 4 are roughly in a row, and 3 are scattered above them. On average, the bottom pieces look a bit more cooked than the top ones.\"\n\nFinal Answer: A",
+        "latency_sec": 13.145
+      }
+    },
+    "ERQA_260": {
+      "raw": {
+        "question_id": "ERQA_260",
+        "question_type": "Task Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.412
+      },
+      "som_full": {
+        "question_id": "ERQA_260",
+        "question_type": "Task Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.741
+      },
+      "grounding": {
+        "question_id": "ERQA_260",
+        "question_type": "Task Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.77
+      },
+      "local_som": {
+        "question_id": "ERQA_260",
+        "question_type": "Task Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.776
+      },
+      "self_check": {
+        "question_id": "ERQA_260",
+        "question_type": "Task Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows an egg carton partially filled with eggs. There are six eggs in total, with four of them placed inside the carton and two outside. The carton appears to be designed for six eggs, indicating that it is not fully filled yet.\n\nStep 2 (Consistency Verification): The image does not contain any arrows, trajectories, colored circles, or labeled points A-D. The focus is on the egg carton and the eggs. The presence of four eggs in the carton out of the six slots suggests that the task is only 67% complete, but since we need to choose from the given options, the closest match is 50%.\n\nStep 3 (Decision): Given the options, the closest representation of the progress is 50%.\n\nFinal Answer: B",
+        "latency_sec": 10.71
+      }
+    },
+    "ERQA_261": {
+      "raw": {
+        "question_id": "ERQA_261",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.407
+      },
+      "som_full": {
+        "question_id": "ERQA_261",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.747
+      },
+      "grounding": {
+        "question_id": "ERQA_261",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.436
+      },
+      "local_som": {
+        "question_id": "ERQA_261",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Final Answer: B",
+        "latency_sec": 0.622
+      },
+      "self_check": {
+        "question_id": "ERQA_261",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows four circled objects, each with a different color: green, purple, red, and yellow. These colors correspond to the choices A, B, C, and D respectively. The objects are placed on a table with various dishes around them. There are no arrows, trajectories, or labeled points A-D present in the image.\n\nStep 2: Upon examining the image, the objects are physical items on a table, and their heights can be visually compared. The green object appears to be taller than the purple, red, and yellow objects. The red object seems shorter than the green one but taller than the yellow one. The yellow object is the shortest among the circled ones.\n\nStep 3: Based on the visual comparison, the tallest circled object is the green one.\n\nFinal Answer: B",
+        "latency_sec": 10.56
+      }
+    },
+    "ERQA_263": {
+      "raw": {
+        "question_id": "ERQA_263",
+        "question_type": "Pointing",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.408
+      },
+      "som_full": {
+        "question_id": "ERQA_263",
+        "question_type": "Pointing",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.439
+      },
+      "grounding": {
+        "question_id": "ERQA_263",
+        "question_type": "Pointing",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.432
+      },
+      "local_som": {
+        "question_id": "ERQA_263",
+        "question_type": "Pointing",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.75
+      },
+      "self_check": {
+        "question_id": "ERQA_263",
+        "question_type": "Pointing",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): Upon examining the image, there are no visible batteries. The arrows are pointing to various items on the table, but none of them specifically point to batteries. The yellow arrow points to a marker, the red arrow points to a pen, the orange arrow points to a microphone, and the purple arrow points to a remote control.\n\nStep 2 (Consistency Verification): Since there are no batteries in the image, none of the arrows can be pointing at batteries. Therefore, the question's premise is incorrect based on the image content.\n\nStep 3 (Decision): Given that the question asks for an arrow pointing at batteries, and there are no batteries in the image, the correct answer cannot be determined from the image. However, if we were to choose based on the question's structure, none of the provided answers would be correct because there are no batteries to point at.\n\nFinal Answer: None of the above",
+        "latency_sec": 11.91
+      }
+    },
+    "ERQA_274": {
+      "raw": {
+        "question_id": "ERQA_274",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.307
+      },
+      "som_full": {
+        "question_id": "ERQA_274",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.638
+      },
+      "grounding": {
+        "question_id": "ERQA_274",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.655
+      },
+      "local_som": {
+        "question_id": "ERQA_274",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.658
+      },
+      "self_check": {
+        "question_id": "ERQA_274",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a printer with drawers. The handle of the top drawer is clearly visible and is located near the center of the drawer. There is a red circle at the bottom of the drawer, which likely indicates the handle's position when the drawer is opened. The other colors mentioned (purple, orange, yellow) do not correspond to any visible marks or handles in the image.\n\nStep 2 (Consistency Verification): The red circle at the bottom of the drawer is the only marker that aligns with the description of the handle's position when the drawer is opened. There are no other markings or handles that could be confused with the red circle.\n\nStep 3 (Decision): Based on the visual evidence, the red circle best represents the position of the center of the handle of the top drawer of the printer if I open the drawer.\n\nFinal Answer: C",
+        "latency_sec": 11.262
+      }
+    },
+    "ERQA_286": {
+      "raw": {
+        "question_id": "ERQA_286",
+        "question_type": "Pointing",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.414
+      },
+      "som_full": {
+        "question_id": "ERQA_286",
+        "question_type": "Pointing",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B",
+        "latency_sec": 0.444
+      },
+      "grounding": {
+        "question_id": "ERQA_286",
+        "question_type": "Pointing",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.76
+      },
+      "local_som": {
+        "question_id": "ERQA_286",
+        "question_type": "Pointing",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.767
+      },
+      "self_check": {
+        "question_id": "ERQA_286",
+        "question_type": "Pointing",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a table with various parts of a construction set, including a wrench. The wrench has a handle with a blue dot on it. There are no green, yellow, or purple dots visible on the handle of the wrench.\n\nStep 2 (Consistency Verification): The blue dot is clearly visible on the handle of the wrench, and there are no conflicting elements in the image that suggest otherwise.\n\nStep 3 (Decision): Based on the visual evidence, the blue dot is on the handle of the wrench.\n\nFinal Answer: D",
+        "latency_sec": 7.488
+      }
+    },
+    "ERQA_291": {
+      "raw": {
+        "question_id": "ERQA_291",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.416
+      },
+      "som_full": {
+        "question_id": "ERQA_291",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.731
+      },
+      "grounding": {
+        "question_id": "ERQA_291",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.754
+      },
+      "local_som": {
+        "question_id": "ERQA_291",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.763
+      },
+      "self_check": {
+        "question_id": "ERQA_291",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a water filter pitcher with its lid placed on the countertop. The lid appears to be in a horizontal position, and there are no visible arrows, trajectories, or colored circles indicating rotation directions. The coordinates provided refer to the pitcher itself, not the lid.\n\nStep 2 (Consistency Verification): Since the lid is not present in the image, we cannot determine its current orientation relative to the pitcher. However, based on typical design, the lid would need to be rotated to fit back onto the pitcher. Given the options, the most logical rotation for a standard pitcher lid is 90 degrees clockwise to align with the pitcher's opening.\n\nStep 3 (Decision): The lid needs to be rotated 90 degrees clockwise to fit properly into the water filter pitcher.\n\nFinal Answer: A",
+        "latency_sec": 10.739
+      }
+    },
+    "ERQA_296": {
+      "raw": {
+        "question_id": "ERQA_296",
+        "question_type": "Pointing",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D",
+        "latency_sec": 0.404
+      },
+      "som_full": {
+        "question_id": "ERQA_296",
+        "question_type": "Pointing",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.732
+      },
+      "grounding": {
+        "question_id": "ERQA_296",
+        "question_type": "Pointing",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.736
+      },
+      "local_som": {
+        "question_id": "ERQA_296",
+        "question_type": "Pointing",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "D",
+        "is_correct": true,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.732
+      },
+      "self_check": {
+        "question_id": "ERQA_296",
+        "question_type": "Pointing",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "D",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows an umbrella attached to a backpack with a strap. There are colored points (green, orange, light pink, and yellow) indicating different parts of the attachment mechanism. The umbrella appears to be secured by a strap that goes around the handle and attaches to the backpack.\n\nStep 2 (Consistency Verification): The colored points correspond to specific parts of the attachment mechanism. The green point seems to be near the buckle, the orange point is closer to the handle, the light pink point is near the strap, and the yellow point is further away, possibly near the top of the strap. The green point is likely the most accessible for removing the umbrella because it's near the buckle, which is typically the first step in unfastening something.\n\nStep 3 (Decision): Based on the visual grounding and consistency checks, the green point is the most logical place to start when trying to remove the umbrella from the backpack.\n\nFinal Answer: A",
+        "latency_sec": 12.439
+      }
+    },
+    "ERQA_304": {
+      "raw": {
+        "question_id": "ERQA_304",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.419
+      },
+      "som_full": {
+        "question_id": "ERQA_304",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.745
+      },
+      "grounding": {
+        "question_id": "ERQA_304",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.792
+      },
+      "local_som": {
+        "question_id": "ERQA_304",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.787
+      },
+      "self_check": {
+        "question_id": "ERQA_304",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check):\n- The image contains a wall with several colored arrows pointing towards different areas.\n- There are two holes marked by the coordinates.\n- The green arrow points to one hole, the purple arrow points to another hole, and there are no yellow or orange arrows visible in the image.\n\nStep 2 (Consistency Verification):\n- The image does not contain any yellow or orange arrows, so these cannot be considered for the question.\n- The green and purple arrows are present, but only the green arrow points to a hole.\n\nStep 3 (Decision):\nThe question asks which colored arrow points to a hole in the wall that's least far apart from another hole in the wall. Since there is only one other hole and the green arrow points to it, the distance between the two holes is minimal. The purple arrow does not point to a hole, so it cannot be considered.\n\nFinal Answer: A",
+        "latency_sec": 11.77
+      }
+    },
+    "ERQA_306": {
+      "raw": {
+        "question_id": "ERQA_306",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.411
+      },
+      "som_full": {
+        "question_id": "ERQA_306",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.61
+      },
+      "grounding": {
+        "question_id": "ERQA_306",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.626
+      },
+      "local_som": {
+        "question_id": "ERQA_306",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.638
+      },
+      "self_check": {
+        "question_id": "ERQA_306",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a flute with numbered keys. The coordinates provided correspond to specific keys on the flute. The keys are labeled numerically from top to bottom, and there are no arrows, trajectories, colored circles, or labeled points A-D present in the image.\n\nStep 2 (Consistency Verification): The image provides a clear view of the flute's keys, and the coordinates match the physical layout of the keys on the flute. There are no hallucinations or semi-transparent mask clutter affecting the interpretation of the keys.\n\nStep 3 (Decision): Based on the visual grounding check and consistency verification, the keys are correctly identified without any hallucinations or clutter. The key at position 14 corresponds to the note F-sharp.\n\nFinal Answer: A",
+        "latency_sec": 10.045
+      }
+    },
+    "ERQA_314": {
+      "raw": {
+        "question_id": "ERQA_314",
+        "question_type": "State Estimation",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.425
+      },
+      "som_full": {
+        "question_id": "ERQA_314",
+        "question_type": "State Estimation",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C",
+        "latency_sec": 0.451
+      },
+      "grounding": {
+        "question_id": "ERQA_314",
+        "question_type": "State Estimation",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.452
+      },
+      "local_som": {
+        "question_id": "ERQA_314",
+        "question_type": "State Estimation",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.755
+      },
+      "self_check": {
+        "question_id": "ERQA_314",
+        "question_type": "State Estimation",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a robot gripper holding a spatula. The spatula appears to be in contact with a bagel placed on a pan. There are no arrows, trajectories, colored circles, or labeled points A-D present in the image. The gripper is clearly visible and is interacting with the spatula and the bagel.\n\nStep 2 (Consistency Verification): The image provides clear visual evidence of the robot gripper holding a spatula that is in contact with the bagel. There is no indication of the gripper holding the bagel itself, nor is there any indication of the spatula not touching the bagel.\n\nStep 3 (Decision): Based on the visual evidence, the gripper is holding a spatula that is touching the bagel.\n\nFinal Answer: B",
+        "latency_sec": 10.569
+      }
+    },
+    "ERQA_358": {
+      "raw": {
+        "question_id": "ERQA_358",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.406
+      },
+      "som_full": {
+        "question_id": "ERQA_358",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D",
+        "latency_sec": 0.44
+      },
+      "grounding": {
+        "question_id": "ERQA_358",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.772
+      },
+      "local_som": {
+        "question_id": "ERQA_358",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.781
+      },
+      "self_check": {
+        "question_id": "ERQA_358",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows a robot located at the bottom center, a ball in front of the robot, and no visible arrows, trajectories, or colored circles. The robot's position is confirmed by its bounding box and center coordinates. The ball is also clearly visible in the image.\n\nStep 2: The robot is positioned directly below the ball, and there are no indications that the ball is out of reach or that the robot needs to move in a specific direction to pick it up. The robot's current position suggests it can easily reach the ball without moving left or right. Closing the gripper would be the next logical step after reaching the ball.\n\nStep 3: Given the robot's current position and the lack of need for movement to the left or right, the most appropriate action is to close the gripper to pick up the ball.\n\nFinal Answer: C",
+        "latency_sec": 10.994
+      }
+    },
+    "ERQA_361": {
+      "raw": {
+        "question_id": "ERQA_361",
+        "question_type": "State Estimation",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.413
+      },
+      "som_full": {
+        "question_id": "ERQA_361",
+        "question_type": "State Estimation",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "Final Answer: B",
+        "latency_sec": 0.623
+      },
+      "grounding": {
+        "question_id": "ERQA_361",
+        "question_type": "State Estimation",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D",
+        "latency_sec": 0.477
+      },
+      "local_som": {
+        "question_id": "ERQA_361",
+        "question_type": "State Estimation",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.783
+      },
+      "self_check": {
+        "question_id": "ERQA_361",
+        "question_type": "State Estimation",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "Let's analyze the image step by step:\n\n1. **Visual Grounding Check**: \n   - The image shows two hands interacting with what appears to be a small tool, likely an Allen wrench, and a socket screw.\n   - The left hand is positioned near the Allen wrench, suggesting it might be holding it.\n   - The right hand is closer to the socket screw, but there is no clear indication that it is in contact with the table leg.\n   - There is no visible Allen wrench on the table; it seems to be in use.\n\n2. **Consistency Verification**:\n   - The left hand is indeed holding the Allen wrench, as indicated by its position relative to the tool.\n   - The right hand is not in contact with the table leg; it is closer to the socket screw.\n   - The Allen wrench is not in contact with the socket screw; it appears to be in motion towards the screw.\n\n3. **Decision**:\n   - Based on the analysis, the most accurate statement is that the left hand is holding the Allen wrench.\n\nFinal Answer: B",
+        "latency_sec": 13.66
+      }
+    },
+    "ERQA_37": {
+      "raw": {
+        "question_id": "ERQA_37",
+        "question_type": "Pointing",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.271
+      },
+      "som_full": {
+        "question_id": "ERQA_37",
+        "question_type": "Pointing",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.574
+      },
+      "grounding": {
+        "question_id": "ERQA_37",
+        "question_type": "Pointing",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.631
+      },
+      "local_som": {
+        "question_id": "ERQA_37",
+        "question_type": "Pointing",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.641
+      },
+      "self_check": {
+        "question_id": "ERQA_37",
+        "question_type": "Pointing",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "Step 1: The yellow circle is located near the bottom left corner of the image, overlapping with the green sponge. The coordinates suggest that the yellow circle is marking a part of the sponge, not the handle or ferrule of a brush.\n\nStep 2: There is no indication of a brush handle or ferrule in the image, and the yellow circle is clearly positioned over the sponge, not the bristles.\n\nStep 3: Based on the visual grounding check and consistency verification, the object part marked in yellow is the sponge.\n\nFinal Answer: D",
+        "latency_sec": 7.036
+      }
+    },
+    "ERQA_372": {
+      "raw": {
+        "question_id": "ERQA_372",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.434
+      },
+      "som_full": {
+        "question_id": "ERQA_372",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D",
+        "latency_sec": 0.444
+      },
+      "grounding": {
+        "question_id": "ERQA_372",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "D",
+        "is_correct": false,
+        "raw_response": "D\nFinal Answer: D",
+        "latency_sec": 0.748
+      },
+      "local_som": {
+        "question_id": "ERQA_372",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.76
+      },
+      "self_check": {
+        "question_id": "ERQA_372",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows a red cosmetics bag placed on a wooden surface. There are no visible arrows, trajectories, colored circles, or labeled points A-D. The bag appears to be rectangular and relatively flat, suggesting it could potentially fit under a bed if pushed down slightly.\n\nStep 2: The bag looks like it could be pushed down a tiny bit, and its material appears to be somewhat flexible, which supports the idea that it might deform to fit under a bed. There are no signs of the bag being too large for such a space.\n\nStep 3: Based on the visual analysis, the bag seems to be deformable enough to fit under a bed if pushed down a little. Therefore, the most appropriate choice is:\n\nFinal Answer: C",
+        "latency_sec": 9.677
+      }
+    },
+    "ERQA_391": {
+      "raw": {
+        "question_id": "ERQA_391",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.42
+      },
+      "som_full": {
+        "question_id": "ERQA_391",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.431
+      },
+      "grounding": {
+        "question_id": "ERQA_391",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.762
+      },
+      "local_som": {
+        "question_id": "ERQA_391",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.767
+      },
+      "self_check": {
+        "question_id": "ERQA_391",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a control panel for a barbecue system with a dial that has markings indicating different heat settings. There are no visible arrows or colored circles, but there are labeled points A-D around the dial. The dial appears to have a range from \"OFF\" to \"ON,\" with intermediate positions likely representing different heat levels.\n\nStep 2 (Consistency Verification): The dial is marked with numbers and letters, suggesting different heat settings. Point A is located near the \"OFF\" position, while point D is near the \"ON\" position. The question asks how to turn the dial to set the flame to medium heat. Since the dial is circular, turning it counterclockwise would decrease the heat level, and turning it clockwise would increase the heat level. Medium heat would likely be between these two extremes.\n\nStep 3 (Decision): Based on the visual cues and the typical layout of such controls, turning the dial counterclockwise from the \"OFF\" position towards the \"ON\" position would likely correspond to increasing the heat level. Therefore, the correct action to set the flame to medium heat would be to turn the dial counterclockwise.\n\nFinal Answer: C",
+        "latency_sec": 15.251
+      }
+    },
+    "ERQA_395": {
+      "raw": {
+        "question_id": "ERQA_395",
+        "question_type": "State Estimation",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "C",
+        "latency_sec": 0.427
+      },
+      "som_full": {
+        "question_id": "ERQA_395",
+        "question_type": "State Estimation",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.751
+      },
+      "grounding": {
+        "question_id": "ERQA_395",
+        "question_type": "State Estimation",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.676
+      },
+      "local_som": {
+        "question_id": "ERQA_395",
+        "question_type": "State Estimation",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Final Answer: A",
+        "latency_sec": 0.658
+      },
+      "self_check": {
+        "question_id": "ERQA_395",
+        "question_type": "State Estimation",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "C",
+        "pred_answer": "C",
+        "is_correct": true,
+        "raw_response": "To solve this problem, I need to identify the point of contact between the person's left index finger and the orange piece. \n\nStep 1: Visual Grounding Check\n- The image shows a pair of hands wearing pink gloves.\n- There is an orange piece near the left hand.\n- The left index finger appears to be touching the orange piece.\n\nStep 2: Consistency Verification\n- The coordinates provided are normalized between 0 and 1000, where [0, 0] is the top left and [1000, 1000] is the bottom right.\n- The point of contact should be within the visible area of the image.\n\nStep 3: Decision\n- The point of contact between the left index finger and the orange piece seems to be around the middle of the orange piece, which corresponds to the normalized coordinates around [329, 432].\n- This matches with option C.\n\nFinal Answer: C",
+        "latency_sec": 12.409
+      }
+    },
+    "ERQA_40": {
+      "raw": {
+        "question_id": "ERQA_40",
+        "question_type": "Trajectory Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.32
+      },
+      "som_full": {
+        "question_id": "ERQA_40",
+        "question_type": "Trajectory Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A",
+        "latency_sec": 0.344
+      },
+      "grounding": {
+        "question_id": "ERQA_40",
+        "question_type": "Trajectory Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "C",
+        "is_correct": false,
+        "raw_response": "C\nFinal Answer: C",
+        "latency_sec": 0.707
+      },
+      "local_som": {
+        "question_id": "ERQA_40",
+        "question_type": "Trajectory Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.729
+      },
+      "self_check": {
+        "question_id": "ERQA_40",
+        "question_type": "Trajectory Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows two arrows, one orange and one purple. The green block is located at coordinates [0.36, 0.37] and the blue block is at [0.10, 0.12]. The orange arrow is pointing towards the blue block, while the purple arrow is pointing away from the green block. There are no red or green arrows present in the image.\n\nStep 2 (Consistency Verification): The orange arrow is the only arrow pointing towards the blue block, which aligns with the goal of moving the green block to the blue block. The purple arrow does not point towards the blue block, so it cannot be used for this task. There are no red or green arrows that could be used for this purpose.\n\nStep 3 (Decision): Based on the visual cues and the arrows' directions, the green block should move towards the blue block using the orange arrow.\n\nFinal Answer: A",
+        "latency_sec": 12.353
+      }
+    },
+    "ERQA_64": {
+      "raw": {
+        "question_id": "ERQA_64",
+        "question_type": "Action Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.294
+      },
+      "som_full": {
+        "question_id": "ERQA_64",
+        "question_type": "Action Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.584
+      },
+      "grounding": {
+        "question_id": "ERQA_64",
+        "question_type": "Action Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.632
+      },
+      "local_som": {
+        "question_id": "ERQA_64",
+        "question_type": "Action Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.643
+      },
+      "self_check": {
+        "question_id": "ERQA_64",
+        "question_type": "Action Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows a room with a Dyson vacuum cleaner located at the bottom left corner. The coordinates indicate that the vacuum cleaner is positioned towards the lower left side of the image.\n\nStep 2 (Consistency Verification): There are no hallucinations or semi-transparent mask clutter affecting the interpretation. The vacuum cleaner's position is clearly marked by the coordinates.\n\nStep 3 (Decision): To center the Dyson vacuum cleaner in the frame, the camera needs to move to the left and up.\n\nFinal Answer: A",
+        "latency_sec": 6.949
+      }
+    },
+    "ERQA_67": {
+      "raw": {
+        "question_id": "ERQA_67",
+        "question_type": "Spatial Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.325
+      },
+      "som_full": {
+        "question_id": "ERQA_67",
+        "question_type": "Spatial Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.641
+      },
+      "grounding": {
+        "question_id": "ERQA_67",
+        "question_type": "Spatial Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.672
+      },
+      "local_som": {
+        "question_id": "ERQA_67",
+        "question_type": "Spatial Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.673
+      },
+      "self_check": {
+        "question_id": "ERQA_67",
+        "question_type": "Spatial Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "Step 1 (Visual Grounding Check): The image shows two robotic arms positioned on either side of a table. There is a dish rack with a blue plate inside it, located near the center of the table. The left robot arm is closer to the dish rack compared to the right robot arm.\n\nStep 2 (Consistency Verification): The visual evidence clearly indicates that the left robot arm is positioned closer to the dish rack containing the blue plate. There are no hallucinations or semi-transparent mask clutters affecting the perception of the relative positions of the robot arms and the dish rack.\n\nStep 3 (Decision): Based on the visual evidence, the left robot arm is closer to the blue plate in the dish rack.\n\nFinal Answer: A",
+        "latency_sec": 9.253
+      }
+    },
+    "ERQA_85": {
+      "raw": {
+        "question_id": "ERQA_85",
+        "question_type": "Task Reasoning",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B",
+        "latency_sec": 0.292
+      },
+      "som_full": {
+        "question_id": "ERQA_85",
+        "question_type": "Task Reasoning",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "A",
+        "is_correct": false,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.583
+      },
+      "grounding": {
+        "question_id": "ERQA_85",
+        "question_type": "Task Reasoning",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.597
+      },
+      "local_som": {
+        "question_id": "ERQA_85",
+        "question_type": "Task Reasoning",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.601
+      },
+      "self_check": {
+        "question_id": "ERQA_85",
+        "question_type": "Task Reasoning",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "B",
+        "pred_answer": "B",
+        "is_correct": true,
+        "raw_response": "Step 1: The image shows a robotic arm attempting to interact with a water bottle on a wooden surface. There are no visible arrows, trajectories, colored circles, or labeled points A-D. The water bottle appears to be upright, and there is no indication that it has been knocked over.\n\nStep 2: Based on the visual evidence, the water bottle is still upright, and there is no sign of it being knocked over. The robotic arm's position suggests it might be trying to grasp or move the bottle, but the bottle itself is not tilted or fallen.\n\nStep 3: Given the visual evidence, the task of knocking over the water bottle does not appear to have been successful.\n\nFinal Answer: B",
+        "latency_sec": 8.865
+      }
+    },
+    "ERQA_94": {
+      "raw": {
+        "question_id": "ERQA_94",
+        "question_type": "State Estimation",
+        "mode": "raw",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A",
+        "latency_sec": 0.298
+      },
+      "som_full": {
+        "question_id": "ERQA_94",
+        "question_type": "State Estimation",
+        "mode": "som_full",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.585
+      },
+      "grounding": {
+        "question_id": "ERQA_94",
+        "question_type": "State Estimation",
+        "mode": "grounding",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "A",
+        "is_correct": true,
+        "raw_response": "A\nFinal Answer: A",
+        "latency_sec": 0.637
+      },
+      "local_som": {
+        "question_id": "ERQA_94",
+        "question_type": "State Estimation",
+        "mode": "local_som",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "B\nFinal Answer: B",
+        "latency_sec": 0.636
+      },
+      "self_check": {
+        "question_id": "ERQA_94",
+        "question_type": "State Estimation",
+        "mode": "self_check",
+        "model_tag": "qwen25-vl-7b",
+        "gt_answer": "A",
+        "pred_answer": "B",
+        "is_correct": false,
+        "raw_response": "Step 1: The image shows a green bin and a robot arm, but there is no yellow cloth visible in the image. The green bin is located at the top left corner, and the robot arm is positioned over a table with various items, including what appears to be a blue cloth, but no yellow cloth is present.\n\nStep 2: There are no arrows, trajectories, colored circles, or labeled points A-D in the image that could indicate the presence of a yellow cloth or its movement into the green bin. The robot's position suggests it might be interacting with the blue cloth, but there is no indication of a yellow cloth being involved.\n\nStep 3: Based on the visual evidence, there is no yellow cloth in the image, and thus, the robot cannot have put a yellow cloth in the green bin.\n\nFinal Answer: B",
+        "latency_sec": 10.514
+      }
+    }
+  }
+}
