@@ -8,7 +8,7 @@ from typing import Any, Dict, List, Optional
 SYSTEM_PROMPT = (
     "You are an embodied AI spatial reasoning assistant. "
     "Analyze the provided visual observation(s) carefully and answer the multiple-choice question. "
-    "Always end your response with `Final Answer: X` where X is a single option letter (A, B, C, or D)."
+    "Always end your response with `Final Answer: X` where X is a single option letter (one of the options provided)."
 )
 
 _DIRECT_ANSWER_SUFFIX_RE = re.compile(
@@ -115,7 +115,8 @@ def build_user_prompt(
             "Follow this 3-step anti-hallucination verification protocol:\n"
             "Step 1 (Visual Grounding Check): Verify which objects and original visual cues (such as arrows, "
             "trajectories, colored circles, or labeled points A-D) actually appear in the image, and confirm "
-            "their relative positions against the coordinates above.\n"
+            "the target and reference object in the correct view against the coordinates above. \n"
+            "Image x increases rightward and y downward. Box centers alone do not establish depth.\n"
             "Step 2 (Consistency Verification): Draft a tentative choice, then explicitly check whether any part "
             "of your reasoning relies on hallucinated objects or semi-transparent mask clutter. If a conflict exists, revise it.\n"
             "Step 3 (Decision): Output your verified final choice as `Final Answer: <Letter>`."

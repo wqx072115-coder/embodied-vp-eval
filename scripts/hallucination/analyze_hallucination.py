@@ -10,6 +10,8 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import csv
+import random
 import sys
 from pathlib import Path
 from typing import Any, Dict, List
@@ -31,12 +33,22 @@ def main() -> None:
     parser.add_argument("--top_k_cases", type=int, default=10)
     args = parser.parse_args()
 
+    if args.top_k_cases < 0:
+        parser.error("--top_k_cases must be nonnegative")
+
     res_dir = Path(args.results_dir)
     mode_preds: Dict[str, List[Dict[str, Any]]] = {}
     for mode in DEFAULT_MODES:
         p = res_dir / f"preds_{args.model_tag}_{mode}.jsonl"
         if p.exists():
-            mode_preds[mode] = read_jsonl(p)
+            records = read_jsonl(p)
+            seen = set()
+            for row in records:
+                qid = row["question_id"]
+                if qid in seen or type(row.get("is_correct")) is not bool:
+                    raise ValueError(f"{p}: duplicate ID or invalid is_correct for {qid}")
+                seen.add(qid)
+            mode_preds[mode] = records
 
     if "raw" not in mode_preds:
         raise FileNotFoundError(
@@ -69,6 +81,12 @@ def main() -> None:
             mode_preds["som_full"], mode_preds["local_som"]
         )
 
+    report["missing_modes"] = [mode for mode in DEFAULT_MODES if mode not in mode_preds]
+    if "local_som" in mode_preds and "self_check" in mode_preds:
+        report["local_som_to_self_check"] = compute_transfer_stats(
+            mode_preds["local_som"], mode_preds["self_check"]
+        )
+
     overload_recovered: List[str] = []
     baseline_recovered: List[str] = []
 
@@ -89,6 +107,25 @@ def main() -> None:
         "baseline_wrong_then_recovered": baseline_recovered[: args.top_k_cases],
     }
 
+    negative_ids = report["vs_raw_transfer"].get("som_full", {}).get("negative_ids", [])
+    review_ids = random.Random(42).sample(negative_ids, min(25, len(negative_ids)))
+    maps = {mode: {r["question_id"]: r for r in rows} for mode, rows in mode_preds.items()}
+    selected = sorted(set(review_ids + overload_recovered[:args.top_k_cases] + baseline_recovered[:args.top_k_cases]))
+    report["case_evidence"] = {
+        qid: {mode: rows[qid] for mode, rows in maps.items() if qid in rows}
+        for qid in selected
+    }
+    # Keep reviewer labels in a separate copy of this reproducible template.
+    template = res_dir / f"hallucination_review_template_{args.model_tag}.csv"
+    with template.open("w", newline="", encoding="utf-8-sig") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["question_id", "question_type", "gt_answer", "raw_answer", "som_full_answer",
+                         "error_category", "visual_evidence"])
+        for qid in review_ids:
+            raw, som = raw_map[qid], som_map[qid]
+            writer.writerow([qid, raw.get("question_type"), raw.get("gt_answer"),
+                             raw.get("pred_answer"), som.get("pred_answer"), "", ""])
+
     out_json = res_dir / f"hallucination_report_{args.model_tag}.json"
     write_json(out_json, report)
 
@@ -96,7 +133,7 @@ def main() -> None:
     md_lines = [
         f"# Hallucination & Visual-Prompt Transfer Report (`{args.model_tag}`)\n",
         "## 1. Transfer Analysis vs. Raw Baseline",
-        "| Mode | Acc (%) | Pos Transfer (W→R) | Neg Transfer (R→W, Overload) | Net Gain (%) |",
+        "| Mode | Acc (%) | Pos Transfer (W→R) | Neg Transfer (R→W) | Net Gain (%) |",
         "| :--- | :---: | :---: | :---: | :---: |",
     ]
     raw_acc = report["accuracy_by_mode"]["raw"]["accuracy"]
@@ -120,6 +157,14 @@ def main() -> None:
             f"`{baseline_recovered[:args.top_k_cases]}`",
         ]
     )
+
+    if "local_som_to_self_check" in report:
+        stats = report["local_som_to_self_check"]
+        md_lines.extend(["", "## Self-check vs. local SoM",
+                         f"Paired questions: {stats['common_samples']}. "
+                         f"Corrected: {stats['positive_transfer_count']}. "
+                         f"Regressed: {stats['negative_transfer_count']}. "
+                         f"Accuracy change: {stats['net_gain_pct']:+.2f} percentage points."])
 
     out_md = res_dir / f"hallucination_cases_{args.model_tag}.md"
     out_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
