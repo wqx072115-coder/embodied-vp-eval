@@ -1,0 +1,141 @@
+{
+  "selection": {
+    "seed": 42,
+    "quotas": {
+      "Spatial Reasoning": 5,
+      "Pointing": 4,
+      "Multi-view Reasoning": 4,
+      "Trajectory Reasoning": 3,
+      "Action Reasoning": 3,
+      "State Estimation": 2,
+      "Task Reasoning": 2,
+      "Other": 1
+    },
+    "manifest_sha256": "657dfe62eda1a44f994565a86196d0871ed84ec43d8fd00d6df7820f3c5c8f75",
+    "algorithm": "Use one Python random.Random(42). Visit categories in listed quota order. Random.sample without replacement from each category sorted by question_id. If the combined draw has no four-image question, continue drawing using the same RNG. Store the accepted subset in frozen manifest order.",
+    "question_count": 24,
+    "image_count": 47
+  },
+  "samples": [
+    {
+      "question_id": "ERQA_12",
+      "question_type": "Trajectory Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_14",
+      "question_type": "State Estimation",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_15",
+      "question_type": "Trajectory Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_26",
+      "question_type": "Action Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_77",
+      "question_type": "Pointing",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_79",
+      "question_type": "Multi-view Reasoning",
+      "num_images": 2
+    },
+    {
+      "question_id": "ERQA_80",
+      "question_type": "Multi-view Reasoning",
+      "num_images": 2
+    },
+    {
+      "question_id": "ERQA_90",
+      "question_type": "Task Reasoning",
+      "num_images": 4
+    },
+    {
+      "question_id": "ERQA_98",
+      "question_type": "Task Reasoning",
+      "num_images": 4
+    },
+    {
+      "question_id": "ERQA_119",
+      "question_type": "Spatial Reasoning",
+      "num_images": 4
+    },
+    {
+      "question_id": "ERQA_126",
+      "question_type": "Multi-view Reasoning",
+      "num_images": 2
+    },
+    {
+      "question_id": "ERQA_138",
+      "question_type": "Pointing",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_164",
+      "question_type": "Spatial Reasoning",
+      "num_images": 2
+    },
+    {
+      "question_id": "ERQA_165",
+      "question_type": "Trajectory Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_216",
+      "question_type": "Spatial Reasoning",
+      "num_images": 3
+    },
+    {
+      "question_id": "ERQA_217",
+      "question_type": "Pointing",
+      "num_images": 4
+    },
+    {
+      "question_id": "ERQA_252",
+      "question_type": "Pointing",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_262",
+      "question_type": "Action Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_299",
+      "question_type": "State Estimation",
+      "num_images": 2
+    },
+    {
+      "question_id": "ERQA_326",
+      "question_type": "Spatial Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_352",
+      "question_type": "Multi-view Reasoning",
+      "num_images": 3
+    },
+    {
+      "question_id": "ERQA_371",
+      "question_type": "Other",
+      "num_images": 3
+    },
+    {
+      "question_id": "ERQA_391",
+      "question_type": "Action Reasoning",
+      "num_images": 1
+    },
+    {
+      "question_id": "ERQA_397",
+      "question_type": "Spatial Reasoning",
+      "num_images": 1
+    }
+  ]
+}
