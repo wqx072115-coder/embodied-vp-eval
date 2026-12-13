@@ -1,0 +1,3786 @@
+{
+  "ERQA_1": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_1_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0155,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_4": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_4_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.3069,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 31% of image area."
+      }
+    ]
+  },
+  "ERQA_7": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_7_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.1621,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 16% of image area."
+      }
+    ]
+  },
+  "ERQA_8": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_8_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.8765,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 88% of image area."
+      }
+    ]
+  },
+  "ERQA_9": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_9_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0321,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 3% of image area."
+      }
+    ]
+  },
+  "ERQA_10": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_10_0.jpg",
+        "num_masks": 101,
+        "coverage_ratio": 0.2581,
+        "mask_summary": "Mode=local_som: 101 labeled mask region(s) covering 26% of image area."
+      }
+    ]
+  },
+  "ERQA_12": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_12_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.0606,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 6% of image area."
+      }
+    ]
+  },
+  "ERQA_13": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_13_0.jpg",
+        "num_masks": 22,
+        "coverage_ratio": 0.506,
+        "mask_summary": "Mode=local_som: 22 labeled mask region(s) covering 51% of image area."
+      }
+    ]
+  },
+  "ERQA_14": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_14_0.jpg",
+        "num_masks": 20,
+        "coverage_ratio": 0.4035,
+        "mask_summary": "Mode=local_som: 20 labeled mask region(s) covering 40% of image area."
+      }
+    ]
+  },
+  "ERQA_15": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_15_0.jpg",
+        "num_masks": 49,
+        "coverage_ratio": 0.4465,
+        "mask_summary": "Mode=local_som: 49 labeled mask region(s) covering 45% of image area."
+      }
+    ]
+  },
+  "ERQA_16": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_16_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1717,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 17% of image area."
+      }
+    ]
+  },
+  "ERQA_17": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_17_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0802,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_18": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_18_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.1661,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 17% of image area."
+      }
+    ]
+  },
+  "ERQA_19": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_19_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0088,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_20": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_20_0.jpg",
+        "num_masks": 30,
+        "coverage_ratio": 0.2264,
+        "mask_summary": "Mode=local_som: 30 labeled mask region(s) covering 23% of image area."
+      }
+    ]
+  },
+  "ERQA_21": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_21_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0141,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_22": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_22_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0378,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_24": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_24_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.2623,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 26% of image area."
+      }
+    ]
+  },
+  "ERQA_25": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_25_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1649,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 16% of image area."
+      }
+    ]
+  },
+  "ERQA_26": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_26_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1671,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 17% of image area."
+      }
+    ]
+  },
+  "ERQA_27": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_27_0.jpg",
+        "num_masks": 27,
+        "coverage_ratio": 0.2021,
+        "mask_summary": "Mode=local_som: 27 labeled mask region(s) covering 20% of image area."
+      }
+    ]
+  },
+  "ERQA_28": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_28_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.2831,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 28% of image area."
+      }
+    ]
+  },
+  "ERQA_29": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_29_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0272,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 3% of image area."
+      }
+    ]
+  },
+  "ERQA_31": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_31_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.1027,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 10% of image area."
+      }
+    ]
+  },
+  "ERQA_32": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_32_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.4373,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 44% of image area."
+      }
+    ]
+  },
+  "ERQA_33": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_33_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0418,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_35": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_35_0.jpg",
+        "num_masks": 42,
+        "coverage_ratio": 0.7254,
+        "mask_summary": "Mode=local_som: 42 labeled mask region(s) covering 73% of image area."
+      }
+    ]
+  },
+  "ERQA_36": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_36_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.1139,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_37": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_37_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0707,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_39": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_39_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.5523,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 55% of image area."
+      }
+    ]
+  },
+  "ERQA_40": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_40_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.4396,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 44% of image area."
+      }
+    ]
+  },
+  "ERQA_41": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_41_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.1051,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_42": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_42_0.jpg",
+        "num_masks": 20,
+        "coverage_ratio": 0.392,
+        "mask_summary": "Mode=local_som: 20 labeled mask region(s) covering 39% of image area."
+      }
+    ]
+  },
+  "ERQA_44": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_44_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.1178,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 12% of image area."
+      }
+    ]
+  },
+  "ERQA_47": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_47_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.1082,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_48": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_48_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0383,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_49": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_49_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0441,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_50": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_50_0.jpg",
+        "num_masks": 29,
+        "coverage_ratio": 0.4773,
+        "mask_summary": "Mode=local_som: 29 labeled mask region(s) covering 48% of image area."
+      }
+    ]
+  },
+  "ERQA_51": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_51_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.097,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 10% of image area."
+      }
+    ]
+  },
+  "ERQA_55": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_55_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0879,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 9% of image area."
+      }
+    ]
+  },
+  "ERQA_57": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_57_0.jpg",
+        "num_masks": 29,
+        "coverage_ratio": 0.7141,
+        "mask_summary": "Mode=local_som: 29 labeled mask region(s) covering 71% of image area."
+      }
+    ]
+  },
+  "ERQA_58": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_58_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.2378,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 24% of image area."
+      }
+    ]
+  },
+  "ERQA_59": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_59_0.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.197,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 20% of image area."
+      }
+    ]
+  },
+  "ERQA_61": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_61_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_62": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_62_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.0669,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_63": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_63_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_64": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_64_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0112,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_65": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_65_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.1982,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 20% of image area."
+      }
+    ]
+  },
+  "ERQA_66": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_66_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0192,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_67": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_67_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0675,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_68": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_68_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.438,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 44% of image area."
+      }
+    ]
+  },
+  "ERQA_69": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_69_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.3057,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 31% of image area."
+      }
+    ]
+  },
+  "ERQA_73": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_73_0.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.4088,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 41% of image area."
+      }
+    ]
+  },
+  "ERQA_74": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_74_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.043,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_76": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_76_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_77": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_77_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_79": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_79_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.045,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 4% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_79_1.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1851,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 19% of image area."
+      }
+    ]
+  },
+  "ERQA_80": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_80_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_80_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_81": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_81_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_81_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_83": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_83_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0936,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 9% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_83_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_84": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_84_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0358,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_85": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_85_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_86": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_86_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_86_1.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.7066,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 71% of image area."
+      }
+    ]
+  },
+  "ERQA_88": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_88_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0122,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_88_1.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0122,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_88_2.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0121,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_88_3.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0122,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_89": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_89_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.1005,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 10% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_89_1.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1114,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 11% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_89_2.jpg",
+        "num_masks": 20,
+        "coverage_ratio": 0.7823,
+        "mask_summary": "Mode=local_som: 20 labeled mask region(s) covering 78% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_89_3.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.2519,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 25% of image area."
+      }
+    ]
+  },
+  "ERQA_90": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_90_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.1141,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 11% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_90_1.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.4288,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 43% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_90_2.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.3385,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 34% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_90_3.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.1437,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 14% of image area."
+      }
+    ]
+  },
+  "ERQA_91": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_91_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0745,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 7% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_91_1.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0544,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 5% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_91_2.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.1055,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 11% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_91_3.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0884,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 9% of image area."
+      }
+    ]
+  },
+  "ERQA_94": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_94_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.3293,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 33% of image area."
+      }
+    ]
+  },
+  "ERQA_98": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_98_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.2055,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 21% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_98_1.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.1215,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 12% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_98_2.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.246,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 25% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_98_3.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.2184,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 22% of image area."
+      }
+    ]
+  },
+  "ERQA_99": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_99_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.07,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_101": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_101_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_101_1.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0482,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 5% of image area."
+      }
+    ]
+  },
+  "ERQA_102": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_102_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.2039,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 20% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_102_1.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.1225,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 12% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_102_2.jpg",
+        "num_masks": 15,
+        "coverage_ratio": 0.1787,
+        "mask_summary": "Mode=local_som: 15 labeled mask region(s) covering 18% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_102_3.jpg",
+        "num_masks": 21,
+        "coverage_ratio": 0.2791,
+        "mask_summary": "Mode=local_som: 21 labeled mask region(s) covering 28% of image area."
+      }
+    ]
+  },
+  "ERQA_103": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_103_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0734,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 7% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_103_1.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0848,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_103_2.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.1493,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 15% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_103_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_104": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_104_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0049,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_110": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_110_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0206,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 2% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_110_1.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0336,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 3% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_110_2.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0524,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 5% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_110_3.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.039,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_111": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_111_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_111_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_111_2.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_111_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_112": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_112_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.543,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 54% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_112_1.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.5402,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 54% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_112_2.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.6802,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 68% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_112_3.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.6937,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 69% of image area."
+      }
+    ]
+  },
+  "ERQA_113": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_113_0.jpg",
+        "num_masks": 23,
+        "coverage_ratio": 0.5573,
+        "mask_summary": "Mode=local_som: 23 labeled mask region(s) covering 56% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_113_1.jpg",
+        "num_masks": 26,
+        "coverage_ratio": 0.5889,
+        "mask_summary": "Mode=local_som: 26 labeled mask region(s) covering 59% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_113_2.jpg",
+        "num_masks": 31,
+        "coverage_ratio": 0.7666,
+        "mask_summary": "Mode=local_som: 31 labeled mask region(s) covering 77% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_113_3.jpg",
+        "num_masks": 26,
+        "coverage_ratio": 0.6802,
+        "mask_summary": "Mode=local_som: 26 labeled mask region(s) covering 68% of image area."
+      }
+    ]
+  },
+  "ERQA_114": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_114_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.4983,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 50% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_114_1.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.2878,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 29% of image area."
+      }
+    ]
+  },
+  "ERQA_117": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_117_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0835,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_117_1.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0781,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_117_2.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0875,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 9% of image area."
+      }
+    ]
+  },
+  "ERQA_118": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_118_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.2726,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 27% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_118_1.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.3895,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 39% of image area."
+      }
+    ]
+  },
+  "ERQA_119": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_119_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_119_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_119_2.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_119_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_120": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_120_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_122": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_122_0.jpg",
+        "num_masks": 42,
+        "coverage_ratio": 0.343,
+        "mask_summary": "Mode=local_som: 42 labeled mask region(s) covering 34% of image area."
+      }
+    ]
+  },
+  "ERQA_124": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_124_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_124_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_124_2.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_124_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_125": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_125_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0136,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_125_1.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0429,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_126": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_126_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_126_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_128": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_128_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.099,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 10% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_128_1.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.4427,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 44% of image area."
+      }
+    ]
+  },
+  "ERQA_133": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_133_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.0872,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 9% of image area."
+      }
+    ]
+  },
+  "ERQA_134": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_134_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_138": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_138_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0783,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_141": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_141_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0004,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_141_1.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0086,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_142": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_142_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0054,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_142_1.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.2998,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 30% of image area."
+      }
+    ]
+  },
+  "ERQA_143": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_143_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.0452,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 5% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_143_1.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.1211,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 12% of image area."
+      }
+    ]
+  },
+  "ERQA_144": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_144_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.1797,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 18% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_144_1.jpg",
+        "num_masks": 45,
+        "coverage_ratio": 0.5553,
+        "mask_summary": "Mode=local_som: 45 labeled mask region(s) covering 56% of image area."
+      }
+    ]
+  },
+  "ERQA_145": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_145_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0117,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_145_1.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.1629,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 16% of image area."
+      }
+    ]
+  },
+  "ERQA_146": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_146_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.0446,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 4% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_146_1.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0447,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_147": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_147_0.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.2781,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 28% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_147_1.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0124,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_148": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_148_0.jpg",
+        "num_masks": 57,
+        "coverage_ratio": 0.7683,
+        "mask_summary": "Mode=local_som: 57 labeled mask region(s) covering 77% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_148_1.jpg",
+        "num_masks": 54,
+        "coverage_ratio": 0.7808,
+        "mask_summary": "Mode=local_som: 54 labeled mask region(s) covering 78% of image area."
+      }
+    ]
+  },
+  "ERQA_150": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_150_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0046,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_154": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_154_0.jpg",
+        "num_masks": 42,
+        "coverage_ratio": 0.9136,
+        "mask_summary": "Mode=local_som: 42 labeled mask region(s) covering 91% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_154_1.jpg",
+        "num_masks": 59,
+        "coverage_ratio": 0.9373,
+        "mask_summary": "Mode=local_som: 59 labeled mask region(s) covering 94% of image area."
+      }
+    ]
+  },
+  "ERQA_155": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_155_0.jpg",
+        "num_masks": 43,
+        "coverage_ratio": 0.1256,
+        "mask_summary": "Mode=local_som: 43 labeled mask region(s) covering 13% of image area."
+      }
+    ]
+  },
+  "ERQA_163": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_163_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0828,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_164": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_164_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.2004,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 20% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_164_1.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.1815,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 18% of image area."
+      }
+    ]
+  },
+  "ERQA_165": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_165_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.1058,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_167": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_167_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.8307,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 83% of image area."
+      }
+    ]
+  },
+  "ERQA_169": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_169_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0005,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_169_1.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0014,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_173": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_173_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0073,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_174": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_174_0.jpg",
+        "num_masks": 37,
+        "coverage_ratio": 0.6168,
+        "mask_summary": "Mode=local_som: 37 labeled mask region(s) covering 62% of image area."
+      }
+    ]
+  },
+  "ERQA_177": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_177_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.0559,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 6% of image area."
+      }
+    ]
+  },
+  "ERQA_178": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_178_0.jpg",
+        "num_masks": 39,
+        "coverage_ratio": 0.2859,
+        "mask_summary": "Mode=local_som: 39 labeled mask region(s) covering 29% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_178_1.jpg",
+        "num_masks": 44,
+        "coverage_ratio": 0.4843,
+        "mask_summary": "Mode=local_som: 44 labeled mask region(s) covering 48% of image area."
+      }
+    ]
+  },
+  "ERQA_180": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_180_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.4318,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 43% of image area."
+      }
+    ]
+  },
+  "ERQA_182": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_182_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0276,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 3% of image area."
+      }
+    ]
+  },
+  "ERQA_183": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_183_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.7989,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 80% of image area."
+      }
+    ]
+  },
+  "ERQA_186": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_186_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.2701,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 27% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_186_1.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.2129,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 21% of image area."
+      }
+    ]
+  },
+  "ERQA_187": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_187_0.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.4775,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 48% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_187_1.jpg",
+        "num_masks": 23,
+        "coverage_ratio": 0.5819,
+        "mask_summary": "Mode=local_som: 23 labeled mask region(s) covering 58% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_187_2.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0233,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 2% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_187_3.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.019,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_191": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_191_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.769,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 77% of image area."
+      }
+    ]
+  },
+  "ERQA_192": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_192_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.0917,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 9% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_192_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_198": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_198_0.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.2349,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 23% of image area."
+      }
+    ]
+  },
+  "ERQA_201": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_201_0.jpg",
+        "num_masks": 47,
+        "coverage_ratio": 0.2604,
+        "mask_summary": "Mode=local_som: 47 labeled mask region(s) covering 26% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_201_1.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.0738,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 7% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_201_2.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.1198,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 12% of image area."
+      }
+    ]
+  },
+  "ERQA_202": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_202_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.6618,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 66% of image area."
+      }
+    ]
+  },
+  "ERQA_204": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_204_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.3451,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 35% of image area."
+      }
+    ]
+  },
+  "ERQA_205": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_205_0.jpg",
+        "num_masks": 44,
+        "coverage_ratio": 0.6244,
+        "mask_summary": "Mode=local_som: 44 labeled mask region(s) covering 62% of image area."
+      }
+    ]
+  },
+  "ERQA_207": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_207_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.5121,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 51% of image area."
+      }
+    ]
+  },
+  "ERQA_209": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_209_0.jpg",
+        "num_masks": 34,
+        "coverage_ratio": 0.1525,
+        "mask_summary": "Mode=local_som: 34 labeled mask region(s) covering 15% of image area."
+      }
+    ]
+  },
+  "ERQA_210": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_210_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.544,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 54% of image area."
+      }
+    ]
+  },
+  "ERQA_212": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_212_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0214,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_214": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_214_0.jpg",
+        "num_masks": 43,
+        "coverage_ratio": 0.5464,
+        "mask_summary": "Mode=local_som: 43 labeled mask region(s) covering 55% of image area."
+      }
+    ]
+  },
+  "ERQA_215": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_215_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.1923,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 19% of image area."
+      }
+    ]
+  },
+  "ERQA_216": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_216_0.jpg",
+        "num_masks": 47,
+        "coverage_ratio": 0.2604,
+        "mask_summary": "Mode=local_som: 47 labeled mask region(s) covering 26% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_216_1.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.0738,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 7% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_216_2.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.1198,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 12% of image area."
+      }
+    ]
+  },
+  "ERQA_217": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_217_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_217_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_217_2.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_217_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_218": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_218_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0447,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_221": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_221_0.jpg",
+        "num_masks": 35,
+        "coverage_ratio": 0.2323,
+        "mask_summary": "Mode=local_som: 35 labeled mask region(s) covering 23% of image area."
+      }
+    ]
+  },
+  "ERQA_222": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_222_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.5307,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 53% of image area."
+      }
+    ]
+  },
+  "ERQA_224": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_224_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0402,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_225": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_225_0.jpg",
+        "num_masks": 25,
+        "coverage_ratio": 0.7948,
+        "mask_summary": "Mode=local_som: 25 labeled mask region(s) covering 79% of image area."
+      }
+    ]
+  },
+  "ERQA_227": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_227_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0537,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 5% of image area."
+      }
+    ]
+  },
+  "ERQA_228": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_228_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0353,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 4% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_228_1.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.0973,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 10% of image area."
+      }
+    ]
+  },
+  "ERQA_229": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_229_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0551,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 6% of image area."
+      }
+    ]
+  },
+  "ERQA_231": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_231_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.0193,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_233": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_233_0.jpg",
+        "num_masks": 73,
+        "coverage_ratio": 0.5762,
+        "mask_summary": "Mode=local_som: 73 labeled mask region(s) covering 58% of image area."
+      }
+    ]
+  },
+  "ERQA_235": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_235_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.2004,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 20% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_235_1.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.1815,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 18% of image area."
+      }
+    ]
+  },
+  "ERQA_236": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_236_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.1932,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 19% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_236_1.jpg",
+        "num_masks": 15,
+        "coverage_ratio": 0.2306,
+        "mask_summary": "Mode=local_som: 15 labeled mask region(s) covering 23% of image area."
+      }
+    ]
+  },
+  "ERQA_238": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_238_0.jpg",
+        "num_masks": 38,
+        "coverage_ratio": 0.2229,
+        "mask_summary": "Mode=local_som: 38 labeled mask region(s) covering 22% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_238_1.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.1274,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 13% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_238_2.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.0481,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 5% of image area."
+      }
+    ]
+  },
+  "ERQA_239": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_239_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_241": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_241_0.jpg",
+        "num_masks": 31,
+        "coverage_ratio": 0.9306,
+        "mask_summary": "Mode=local_som: 31 labeled mask region(s) covering 93% of image area."
+      }
+    ]
+  },
+  "ERQA_242": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_242_0.jpg",
+        "num_masks": 22,
+        "coverage_ratio": 0.3932,
+        "mask_summary": "Mode=local_som: 22 labeled mask region(s) covering 39% of image area."
+      }
+    ]
+  },
+  "ERQA_244": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_244_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.188,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 19% of image area."
+      }
+    ]
+  },
+  "ERQA_246": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_246_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0763,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_247": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_247_0.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.3653,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 37% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_247_1.jpg",
+        "num_masks": 33,
+        "coverage_ratio": 0.4612,
+        "mask_summary": "Mode=local_som: 33 labeled mask region(s) covering 46% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_247_2.jpg",
+        "num_masks": 27,
+        "coverage_ratio": 0.3602,
+        "mask_summary": "Mode=local_som: 27 labeled mask region(s) covering 36% of image area."
+      }
+    ]
+  },
+  "ERQA_248": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_248_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.4,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 40% of image area."
+      }
+    ]
+  },
+  "ERQA_250": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_250_0.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.1239,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 12% of image area."
+      }
+    ]
+  },
+  "ERQA_252": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_252_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.279,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 28% of image area."
+      }
+    ]
+  },
+  "ERQA_254": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_254_0.jpg",
+        "num_masks": 30,
+        "coverage_ratio": 0.3989,
+        "mask_summary": "Mode=local_som: 30 labeled mask region(s) covering 40% of image area."
+      }
+    ]
+  },
+  "ERQA_256": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_256_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0829,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_258": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_258_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0011,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_258_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_259": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_259_0.jpg",
+        "num_masks": 54,
+        "coverage_ratio": 0.2758,
+        "mask_summary": "Mode=local_som: 54 labeled mask region(s) covering 28% of image area."
+      }
+    ]
+  },
+  "ERQA_260": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_260_0.jpg",
+        "num_masks": 25,
+        "coverage_ratio": 0.4176,
+        "mask_summary": "Mode=local_som: 25 labeled mask region(s) covering 42% of image area."
+      }
+    ]
+  },
+  "ERQA_261": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_261_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_262": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_262_0.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0175,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_263": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_263_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_265": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_265_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.0882,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 9% of image area."
+      }
+    ]
+  },
+  "ERQA_268": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_268_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0093,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_270": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_270_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0816,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_270_1.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0636,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 6% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_270_2.jpg",
+        "num_masks": 1,
+        "coverage_ratio": 0.0004,
+        "mask_summary": "Mode=local_som: 1 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_271": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_271_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0191,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_272": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_272_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.3715,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 37% of image area."
+      }
+    ]
+  },
+  "ERQA_274": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_274_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.3139,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 31% of image area."
+      }
+    ]
+  },
+  "ERQA_276": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_276_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.1038,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 10% of image area."
+      }
+    ]
+  },
+  "ERQA_277": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_277_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0129,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_278": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_278_0.jpg",
+        "num_masks": 67,
+        "coverage_ratio": 0.6743,
+        "mask_summary": "Mode=local_som: 67 labeled mask region(s) covering 67% of image area."
+      }
+    ]
+  },
+  "ERQA_279": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_279_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0523,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 5% of image area."
+      }
+    ]
+  },
+  "ERQA_281": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_281_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.0365,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_283": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_283_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.1058,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_285": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_285_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.4665,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 47% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_285_1.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.5789,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 58% of image area."
+      }
+    ]
+  },
+  "ERQA_286": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_286_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0099,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_289": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_289_0.jpg",
+        "num_masks": 29,
+        "coverage_ratio": 0.3854,
+        "mask_summary": "Mode=local_som: 29 labeled mask region(s) covering 39% of image area."
+      }
+    ]
+  },
+  "ERQA_291": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_291_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.5357,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 54% of image area."
+      }
+    ]
+  },
+  "ERQA_292": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_292_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0081,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_293": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_293_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_294": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_294_0.jpg",
+        "num_masks": 20,
+        "coverage_ratio": 0.4371,
+        "mask_summary": "Mode=local_som: 20 labeled mask region(s) covering 44% of image area."
+      }
+    ]
+  },
+  "ERQA_296": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_296_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_298": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_298_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.4678,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 47% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_298_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_299": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_299_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.0369,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 4% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_299_1.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.0769,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_302": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_302_0.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.931,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 93% of image area."
+      }
+    ]
+  },
+  "ERQA_303": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_303_0.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.325,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 32% of image area."
+      }
+    ]
+  },
+  "ERQA_304": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_304_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.988,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 99% of image area."
+      }
+    ]
+  },
+  "ERQA_305": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_305_0.jpg",
+        "num_masks": 22,
+        "coverage_ratio": 0.9768,
+        "mask_summary": "Mode=local_som: 22 labeled mask region(s) covering 98% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_305_1.jpg",
+        "num_masks": 41,
+        "coverage_ratio": 0.9621,
+        "mask_summary": "Mode=local_som: 41 labeled mask region(s) covering 96% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_305_2.jpg",
+        "num_masks": 31,
+        "coverage_ratio": 0.9712,
+        "mask_summary": "Mode=local_som: 31 labeled mask region(s) covering 97% of image area."
+      }
+    ]
+  },
+  "ERQA_306": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_306_0.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.2043,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 20% of image area."
+      }
+    ]
+  },
+  "ERQA_308": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_308_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.6912,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 69% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_308_1.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.3787,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 38% of image area."
+      }
+    ]
+  },
+  "ERQA_310": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_310_0.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.3353,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 34% of image area."
+      }
+    ]
+  },
+  "ERQA_311": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_311_0.jpg",
+        "num_masks": 22,
+        "coverage_ratio": 0.0788,
+        "mask_summary": "Mode=local_som: 22 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_311_1.jpg",
+        "num_masks": 28,
+        "coverage_ratio": 0.1385,
+        "mask_summary": "Mode=local_som: 28 labeled mask region(s) covering 14% of image area."
+      }
+    ]
+  },
+  "ERQA_313": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_313_0.jpg",
+        "num_masks": 15,
+        "coverage_ratio": 0.4951,
+        "mask_summary": "Mode=local_som: 15 labeled mask region(s) covering 50% of image area."
+      }
+    ]
+  },
+  "ERQA_314": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_314_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_315": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_315_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.9719,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 97% of image area."
+      }
+    ]
+  },
+  "ERQA_316": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_316_0.jpg",
+        "num_masks": 37,
+        "coverage_ratio": 0.5244,
+        "mask_summary": "Mode=local_som: 37 labeled mask region(s) covering 52% of image area."
+      }
+    ]
+  },
+  "ERQA_317": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_317_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.007,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_318": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_318_0.jpg",
+        "num_masks": 45,
+        "coverage_ratio": 0.299,
+        "mask_summary": "Mode=local_som: 45 labeled mask region(s) covering 30% of image area."
+      }
+    ]
+  },
+  "ERQA_319": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_319_0.jpg",
+        "num_masks": 60,
+        "coverage_ratio": 0.5353,
+        "mask_summary": "Mode=local_som: 60 labeled mask region(s) covering 54% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_319_1.jpg",
+        "num_masks": 69,
+        "coverage_ratio": 0.5909,
+        "mask_summary": "Mode=local_som: 69 labeled mask region(s) covering 59% of image area."
+      }
+    ]
+  },
+  "ERQA_320": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_320_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0035,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_322": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_322_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0063,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_322_1.jpg",
+        "num_masks": 15,
+        "coverage_ratio": 0.2233,
+        "mask_summary": "Mode=local_som: 15 labeled mask region(s) covering 22% of image area."
+      }
+    ]
+  },
+  "ERQA_323": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_323_0.jpg",
+        "num_masks": 15,
+        "coverage_ratio": 0.3755,
+        "mask_summary": "Mode=local_som: 15 labeled mask region(s) covering 38% of image area."
+      }
+    ]
+  },
+  "ERQA_324": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_324_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.0678,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_326": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_326_0.jpg",
+        "num_masks": 33,
+        "coverage_ratio": 0.6597,
+        "mask_summary": "Mode=local_som: 33 labeled mask region(s) covering 66% of image area."
+      }
+    ]
+  },
+  "ERQA_329": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_329_0.jpg",
+        "num_masks": 33,
+        "coverage_ratio": 0.6591,
+        "mask_summary": "Mode=local_som: 33 labeled mask region(s) covering 66% of image area."
+      }
+    ]
+  },
+  "ERQA_333": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_333_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.8295,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 83% of image area."
+      }
+    ]
+  },
+  "ERQA_334": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_334_0.jpg",
+        "num_masks": 34,
+        "coverage_ratio": 0.2744,
+        "mask_summary": "Mode=local_som: 34 labeled mask region(s) covering 27% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_334_1.jpg",
+        "num_masks": 24,
+        "coverage_ratio": 0.7489,
+        "mask_summary": "Mode=local_som: 24 labeled mask region(s) covering 75% of image area."
+      }
+    ]
+  },
+  "ERQA_335": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_335_0.jpg",
+        "num_masks": 43,
+        "coverage_ratio": 0.3288,
+        "mask_summary": "Mode=local_som: 43 labeled mask region(s) covering 33% of image area."
+      }
+    ]
+  },
+  "ERQA_337": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_337_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.013,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_338": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_338_0.jpg",
+        "num_masks": 11,
+        "coverage_ratio": 0.0252,
+        "mask_summary": "Mode=local_som: 11 labeled mask region(s) covering 3% of image area."
+      }
+    ]
+  },
+  "ERQA_341": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_341_0.jpg",
+        "num_masks": 8,
+        "coverage_ratio": 0.0465,
+        "mask_summary": "Mode=local_som: 8 labeled mask region(s) covering 5% of image area."
+      }
+    ]
+  },
+  "ERQA_343": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_343_0.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0021,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_344": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_344_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_345": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_345_0.jpg",
+        "num_masks": 9,
+        "coverage_ratio": 0.2269,
+        "mask_summary": "Mode=local_som: 9 labeled mask region(s) covering 23% of image area."
+      }
+    ]
+  },
+  "ERQA_346": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_346_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0447,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 4% of image area."
+      }
+    ]
+  },
+  "ERQA_349": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_349_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0082,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 1% of image area."
+      }
+    ]
+  },
+  "ERQA_350": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_350_0.jpg",
+        "num_masks": 43,
+        "coverage_ratio": 0.5422,
+        "mask_summary": "Mode=local_som: 43 labeled mask region(s) covering 54% of image area."
+      }
+    ]
+  },
+  "ERQA_351": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_351_0.jpg",
+        "num_masks": 23,
+        "coverage_ratio": 0.0889,
+        "mask_summary": "Mode=local_som: 23 labeled mask region(s) covering 9% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_351_1.jpg",
+        "num_masks": 18,
+        "coverage_ratio": 0.1138,
+        "mask_summary": "Mode=local_som: 18 labeled mask region(s) covering 11% of image area."
+      }
+    ]
+  },
+  "ERQA_352": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_352_0.jpg",
+        "num_masks": 31,
+        "coverage_ratio": 0.9058,
+        "mask_summary": "Mode=local_som: 31 labeled mask region(s) covering 91% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_352_1.jpg",
+        "num_masks": 38,
+        "coverage_ratio": 0.8997,
+        "mask_summary": "Mode=local_som: 38 labeled mask region(s) covering 90% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_352_2.jpg",
+        "num_masks": 51,
+        "coverage_ratio": 0.914,
+        "mask_summary": "Mode=local_som: 51 labeled mask region(s) covering 91% of image area."
+      }
+    ]
+  },
+  "ERQA_354": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_354_0.jpg",
+        "num_masks": 7,
+        "coverage_ratio": 0.4748,
+        "mask_summary": "Mode=local_som: 7 labeled mask region(s) covering 47% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_354_1.jpg",
+        "num_masks": 13,
+        "coverage_ratio": 0.2153,
+        "mask_summary": "Mode=local_som: 13 labeled mask region(s) covering 22% of image area."
+      }
+    ]
+  },
+  "ERQA_355": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_355_0.jpg",
+        "num_masks": 12,
+        "coverage_ratio": 0.3854,
+        "mask_summary": "Mode=local_som: 12 labeled mask region(s) covering 39% of image area."
+      }
+    ]
+  },
+  "ERQA_357": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_357_0.jpg",
+        "num_masks": 44,
+        "coverage_ratio": 0.4536,
+        "mask_summary": "Mode=local_som: 44 labeled mask region(s) covering 45% of image area."
+      }
+    ]
+  },
+  "ERQA_358": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_358_0.jpg",
+        "num_masks": 55,
+        "coverage_ratio": 0.3642,
+        "mask_summary": "Mode=local_som: 55 labeled mask region(s) covering 36% of image area."
+      }
+    ]
+  },
+  "ERQA_359": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_359_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.8861,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 89% of image area."
+      }
+    ]
+  },
+  "ERQA_360": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_360_0.jpg",
+        "num_masks": 26,
+        "coverage_ratio": 0.8957,
+        "mask_summary": "Mode=local_som: 26 labeled mask region(s) covering 90% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_360_1.jpg",
+        "num_masks": 2,
+        "coverage_ratio": 0.0205,
+        "mask_summary": "Mode=local_som: 2 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_361": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_361_0.jpg",
+        "num_masks": 10,
+        "coverage_ratio": 0.9338,
+        "mask_summary": "Mode=local_som: 10 labeled mask region(s) covering 93% of image area."
+      }
+    ]
+  },
+  "ERQA_363": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_363_0.jpg",
+        "num_masks": 54,
+        "coverage_ratio": 0.604,
+        "mask_summary": "Mode=local_som: 54 labeled mask region(s) covering 60% of image area."
+      }
+    ]
+  },
+  "ERQA_364": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_364_0.jpg",
+        "num_masks": 17,
+        "coverage_ratio": 0.2044,
+        "mask_summary": "Mode=local_som: 17 labeled mask region(s) covering 20% of image area."
+      }
+    ]
+  },
+  "ERQA_365": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_365_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.6362,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 64% of image area."
+      }
+    ]
+  },
+  "ERQA_366": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_366_0.jpg",
+        "num_masks": 27,
+        "coverage_ratio": 0.2525,
+        "mask_summary": "Mode=local_som: 27 labeled mask region(s) covering 25% of image area."
+      }
+    ]
+  },
+  "ERQA_367": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_367_0.jpg",
+        "num_masks": 121,
+        "coverage_ratio": 0.5812,
+        "mask_summary": "Mode=local_som: 121 labeled mask region(s) covering 58% of image area."
+      }
+    ]
+  },
+  "ERQA_368": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_368_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.012,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 1% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_368_1.jpg",
+        "num_masks": 23,
+        "coverage_ratio": 0.5508,
+        "mask_summary": "Mode=local_som: 23 labeled mask region(s) covering 55% of image area."
+      }
+    ]
+  },
+  "ERQA_369": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_369_0.jpg",
+        "num_masks": 4,
+        "coverage_ratio": 0.0156,
+        "mask_summary": "Mode=local_som: 4 labeled mask region(s) covering 2% of image area."
+      }
+    ]
+  },
+  "ERQA_371": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_371_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_371_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_371_2.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_372": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_372_0.jpg",
+        "num_masks": 5,
+        "coverage_ratio": 0.4176,
+        "mask_summary": "Mode=local_som: 5 labeled mask region(s) covering 42% of image area."
+      }
+    ]
+  },
+  "ERQA_373": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_373_0.jpg",
+        "num_masks": 22,
+        "coverage_ratio": 0.0755,
+        "mask_summary": "Mode=local_som: 22 labeled mask region(s) covering 8% of image area."
+      }
+    ]
+  },
+  "ERQA_375": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_375_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_377": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_377_0.jpg",
+        "num_masks": 14,
+        "coverage_ratio": 0.1571,
+        "mask_summary": "Mode=local_som: 14 labeled mask region(s) covering 16% of image area."
+      }
+    ]
+  },
+  "ERQA_378": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_378_0.jpg",
+        "num_masks": 52,
+        "coverage_ratio": 0.8421,
+        "mask_summary": "Mode=local_som: 52 labeled mask region(s) covering 84% of image area."
+      }
+    ]
+  },
+  "ERQA_380": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_380_0.jpg",
+        "num_masks": 16,
+        "coverage_ratio": 0.067,
+        "mask_summary": "Mode=local_som: 16 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_381": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_381_0.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_381_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_381_2.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0162,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 2% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_381_3.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_382": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_382_0.jpg",
+        "num_masks": 42,
+        "coverage_ratio": 0.3092,
+        "mask_summary": "Mode=local_som: 42 labeled mask region(s) covering 31% of image area."
+      }
+    ]
+  },
+  "ERQA_383": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_383_0.jpg",
+        "num_masks": 39,
+        "coverage_ratio": 0.2947,
+        "mask_summary": "Mode=local_som: 39 labeled mask region(s) covering 29% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_383_1.jpg",
+        "num_masks": 41,
+        "coverage_ratio": 0.5642,
+        "mask_summary": "Mode=local_som: 41 labeled mask region(s) covering 56% of image area."
+      },
+      {
+        "img_idx": 2,
+        "output_rel_path": "cache/seg/local_som/ERQA_383_2.jpg",
+        "num_masks": 38,
+        "coverage_ratio": 0.1428,
+        "mask_summary": "Mode=local_som: 38 labeled mask region(s) covering 14% of image area."
+      },
+      {
+        "img_idx": 3,
+        "output_rel_path": "cache/seg/local_som/ERQA_383_3.jpg",
+        "num_masks": 45,
+        "coverage_ratio": 0.6667,
+        "mask_summary": "Mode=local_som: 45 labeled mask region(s) covering 67% of image area."
+      }
+    ]
+  },
+  "ERQA_385": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_385_0.jpg",
+        "num_masks": 19,
+        "coverage_ratio": 0.3038,
+        "mask_summary": "Mode=local_som: 19 labeled mask region(s) covering 30% of image area."
+      }
+    ]
+  },
+  "ERQA_388": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_388_0.jpg",
+        "num_masks": 26,
+        "coverage_ratio": 0.7998,
+        "mask_summary": "Mode=local_som: 26 labeled mask region(s) covering 80% of image area."
+      }
+    ]
+  },
+  "ERQA_389": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_389_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.7886,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 79% of image area."
+      }
+    ]
+  },
+  "ERQA_391": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_391_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0746,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 7% of image area."
+      }
+    ]
+  },
+  "ERQA_393": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_393_0.jpg",
+        "num_masks": 3,
+        "coverage_ratio": 0.0809,
+        "mask_summary": "Mode=local_som: 3 labeled mask region(s) covering 8% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_393_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  },
+  "ERQA_395": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_395_0.jpg",
+        "num_masks": 20,
+        "coverage_ratio": 0.3761,
+        "mask_summary": "Mode=local_som: 20 labeled mask region(s) covering 38% of image area."
+      }
+    ]
+  },
+  "ERQA_397": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_397_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.0272,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 3% of image area."
+      }
+    ]
+  },
+  "ERQA_400": {
+    "mode": "local_som",
+    "images": [
+      {
+        "img_idx": 0,
+        "output_rel_path": "cache/seg/local_som/ERQA_400_0.jpg",
+        "num_masks": 6,
+        "coverage_ratio": 0.4678,
+        "mask_summary": "Mode=local_som: 6 labeled mask region(s) covering 47% of image area."
+      },
+      {
+        "img_idx": 1,
+        "output_rel_path": "cache/seg/local_som/ERQA_400_1.jpg",
+        "num_masks": 0,
+        "coverage_ratio": 0.0,
+        "mask_summary": "Mode=local_som: 0 labeled mask region(s) covering 0% of image area."
+      }
+    ]
+  }
+}
