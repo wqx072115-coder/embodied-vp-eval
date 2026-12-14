@@ -1,0 +1,603 @@
+{
+  "model_tag": "qwen25-vl-7b",
+  "unknown_by_mode": {
+    "raw": 0,
+    "som_full": 0,
+    "grounding": 0,
+    "local_som": 0,
+    "self_check": 9,
+    "sparse": 0,
+    "strict": 37
+  },
+  "vs_raw": {
+    "som_full": {
+      "n": 250,
+      "before_correct": 95,
+      "after_correct": 98,
+      "wrong_to_right": 31,
+      "right_to_wrong": 28,
+      "both_right": 67,
+      "both_wrong": 124,
+      "delta_pp": 1.2,
+      "right_to_wrong_pct": 11.2,
+      "loss_on_initially_correct_pct": 29.47,
+      "mcnemar_exact_p_unadjusted": 0.794844
+    },
+    "grounding": {
+      "n": 250,
+      "before_correct": 95,
+      "after_correct": 92,
+      "wrong_to_right": 24,
+      "right_to_wrong": 27,
+      "both_right": 68,
+      "both_wrong": 131,
+      "delta_pp": -1.2,
+      "right_to_wrong_pct": 10.8,
+      "loss_on_initially_correct_pct": 28.42,
+      "mcnemar_exact_p_unadjusted": 0.779768
+    },
+    "local_som": {
+      "n": 250,
+      "before_correct": 95,
+      "after_correct": 91,
+      "wrong_to_right": 28,
+      "right_to_wrong": 32,
+      "both_right": 63,
+      "both_wrong": 127,
+      "delta_pp": -1.6,
+      "right_to_wrong_pct": 12.8,
+      "loss_on_initially_correct_pct": 33.68,
+      "mcnemar_exact_p_unadjusted": 0.698883
+    },
+    "self_check": {
+      "n": 250,
+      "before_correct": 95,
+      "after_correct": 87,
+      "wrong_to_right": 37,
+      "right_to_wrong": 45,
+      "both_right": 50,
+      "both_wrong": 118,
+      "delta_pp": -3.2,
+      "right_to_wrong_pct": 18.0,
+      "loss_on_initially_correct_pct": 47.37,
+      "mcnemar_exact_p_unadjusted": 0.439705
+    },
+    "sparse": {
+      "n": 250,
+      "before_correct": 95,
+      "after_correct": 96,
+      "wrong_to_right": 31,
+      "right_to_wrong": 30,
+      "both_right": 65,
+      "both_wrong": 124,
+      "delta_pp": 0.4,
+      "right_to_wrong_pct": 12.0,
+      "loss_on_initially_correct_pct": 31.58,
+      "mcnemar_exact_p_unadjusted": 1
+    }
+  },
+  "raw_to_dense_by_cue_ai_preliminary": {
+    "with": {
+      "n": 86,
+      "before_correct": 31,
+      "after_correct": 30,
+      "wrong_to_right": 12,
+      "right_to_wrong": 13,
+      "both_right": 18,
+      "both_wrong": 43,
+      "delta_pp": -1.16,
+      "right_to_wrong_pct": 15.12,
+      "loss_on_initially_correct_pct": 41.94,
+      "mcnemar_exact_p_unadjusted": 1
+    },
+    "without": {
+      "n": 164,
+      "before_correct": 64,
+      "after_correct": 68,
+      "wrong_to_right": 19,
+      "right_to_wrong": 15,
+      "both_right": 49,
+      "both_wrong": 81,
+      "delta_pp": 2.44,
+      "right_to_wrong_pct": 9.15,
+      "loss_on_initially_correct_pct": 23.44,
+      "mcnemar_exact_p_unadjusted": 0.607591
+    }
+  },
+  "raw_to_dense_by_type": {
+    "Action Reasoning": {
+      "n": 46,
+      "before_correct": 18,
+      "after_correct": 18,
+      "wrong_to_right": 6,
+      "right_to_wrong": 6,
+      "both_right": 12,
+      "both_wrong": 22,
+      "delta_pp": 0.0,
+      "right_to_wrong_pct": 13.04,
+      "loss_on_initially_correct_pct": 33.33,
+      "mcnemar_exact_p_unadjusted": 1
+    },
+    "Multi-view Reasoning": {
+      "n": 22,
+      "before_correct": 2,
+      "after_correct": 4,
+      "wrong_to_right": 3,
+      "right_to_wrong": 1,
+      "both_right": 1,
+      "both_wrong": 17,
+      "delta_pp": 9.09,
+      "right_to_wrong_pct": 4.55,
+      "loss_on_initially_correct_pct": 50.0,
+      "mcnemar_exact_p_unadjusted": 0.625
+    },
+    "Other": {
+      "n": 7,
+      "before_correct": 0,
+      "after_correct": 1,
+      "wrong_to_right": 1,
+      "right_to_wrong": 0,
+      "both_right": 0,
+      "both_wrong": 6,
+      "delta_pp": 14.29,
+      "right_to_wrong_pct": 0.0,
+      "loss_on_initially_correct_pct": 0.0,
+      "mcnemar_exact_p_unadjusted": 1
+    },
+    "Pointing": {
+      "n": 22,
+      "before_correct": 11,
+      "after_correct": 6,
+      "wrong_to_right": 1,
+      "right_to_wrong": 6,
+      "both_right": 5,
+      "both_wrong": 10,
+      "delta_pp": -22.73,
+      "right_to_wrong_pct": 27.27,
+      "loss_on_initially_correct_pct": 54.55,
+      "mcnemar_exact_p_unadjusted": 0.125
+    },
+    "Spatial Reasoning": {
+      "n": 53,
+      "before_correct": 21,
+      "after_correct": 19,
+      "wrong_to_right": 4,
+      "right_to_wrong": 6,
+      "both_right": 15,
+      "both_wrong": 28,
+      "delta_pp": -3.77,
+      "right_to_wrong_pct": 11.32,
+      "loss_on_initially_correct_pct": 28.57,
+      "mcnemar_exact_p_unadjusted": 0.753906
+    },
+    "State Estimation": {
+      "n": 35,
+      "before_correct": 19,
+      "after_correct": 19,
+      "wrong_to_right": 4,
+      "right_to_wrong": 4,
+      "both_right": 15,
+      "both_wrong": 12,
+      "delta_pp": 0.0,
+      "right_to_wrong_pct": 11.43,
+      "loss_on_initially_correct_pct": 21.05,
+      "mcnemar_exact_p_unadjusted": 1
+    },
+    "Task Reasoning": {
+      "n": 23,
+      "before_correct": 12,
+      "after_correct": 14,
+      "wrong_to_right": 4,
+      "right_to_wrong": 2,
+      "both_right": 10,
+      "both_wrong": 7,
+      "delta_pp": 8.7,
+      "right_to_wrong_pct": 8.7,
+      "loss_on_initially_correct_pct": 16.67,
+      "mcnemar_exact_p_unadjusted": 0.6875
+    },
+    "Trajectory Reasoning": {
+      "n": 42,
+      "before_correct": 12,
+      "after_correct": 17,
+      "wrong_to_right": 8,
+      "right_to_wrong": 3,
+      "both_right": 9,
+      "both_wrong": 22,
+      "delta_pp": 11.9,
+      "right_to_wrong_pct": 7.14,
+      "loss_on_initially_correct_pct": 25.0,
+      "mcnemar_exact_p_unadjusted": 0.226562
+    }
+  },
+  "dense_loss_categories_ai_preliminary": {
+    "template": {
+      "证据不足": 4,
+      "编号或色彩混淆": 9,
+      "掩码遮挡或细节损失": 6,
+      "空间或方向误判": 6
+    },
+    "all": {
+      "证据不足": 4,
+      "编号或色彩混淆": 11,
+      "掩码遮挡或细节损失": 6,
+      "空间或方向误判": 7
+    }
+  },
+  "dense_loss_categories_human_reviewed": {
+    "template": {
+      "证据不足": 4,
+      "编号或色彩混淆": 9,
+      "掩码遮挡或细节损失": 6,
+      "空间或方向误判": 6
+    },
+    "all": {
+      "证据不足": 4,
+      "编号或色彩混淆": 11,
+      "掩码遮挡或细节损失": 6,
+      "空间或方向误判": 7
+    }
+  },
+  "local_to_self_check": {
+    "n": 250,
+    "before_correct": 91,
+    "after_correct": 87,
+    "wrong_to_right": 34,
+    "right_to_wrong": 38,
+    "both_right": 53,
+    "both_wrong": 125,
+    "delta_pp": -1.6,
+    "right_to_wrong_pct": 15.2,
+    "loss_on_initially_correct_pct": 41.76,
+    "mcnemar_exact_p_unadjusted": 0.723948
+  },
+  "local_to_strict": {
+    "n": 250,
+    "before_correct": 91,
+    "after_correct": 84,
+    "wrong_to_right": 32,
+    "right_to_wrong": 39,
+    "both_right": 52,
+    "both_wrong": 127,
+    "delta_pp": -2.8,
+    "right_to_wrong_pct": 15.6,
+    "loss_on_initially_correct_pct": 42.86,
+    "mcnemar_exact_p_unadjusted": 0.476688
+  },
+  "on_raw_to_dense_losses_only": {
+    "local_to_self_check": {
+      "n": 28,
+      "before_correct": 10,
+      "after_correct": 12,
+      "wrong_to_right": 6,
+      "right_to_wrong": 4,
+      "both_right": 6,
+      "both_wrong": 12,
+      "delta_pp": 7.14,
+      "right_to_wrong_pct": 14.29,
+      "loss_on_initially_correct_pct": 40.0,
+      "mcnemar_exact_p_unadjusted": 0.753906
+    },
+    "local_to_strict": {
+      "n": 28,
+      "before_correct": 10,
+      "after_correct": 11,
+      "wrong_to_right": 5,
+      "right_to_wrong": 4,
+      "both_right": 6,
+      "both_wrong": 13,
+      "delta_pp": 3.57,
+      "right_to_wrong_pct": 14.29,
+      "loss_on_initially_correct_pct": 40.0,
+      "mcnemar_exact_p_unadjusted": 1
+    }
+  },
+  "invalid_final_counts": {
+    "N/A": 21,
+    "no_final_choice": 14,
+    "None of the above": 2
+  },
+  "invalid_originally_credited": [
+    "ERQA_13",
+    "ERQA_126",
+    "ERQA_187"
+  ],
+  "invalid_final_responses": [
+    {
+      "question_id": "ERQA_1",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": false,
+      "ending": "t could pick up and move, none of the given choices can be logically concluded based on the image content.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_10",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "al cue is provided, I cannot confidently choose one of the options A, B, C, or D based on the image alone.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_13",
+      "reason": "N/A",
+      "original": "B",
+      "credited": true,
+      "local_correct": false,
+      "ending": " lack of relevant information in the image, I cannot provide a valid answer based on the provided choices.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_47",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": true,
+      "ending": "bjects in the image, the correct answer cannot be determined from the provided image and question context.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_49",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": false,
+      "ending": "e. Therefore, based on the available information, none of the provided options can be definitively chosen.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_66",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": true,
+      "ending": "data. Therefore, based on the available information, none of the given options can be definitively chosen.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_76",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "e near the bottle.\n\nStep 3: Decision\n- Given the lack of clear visual cues and the need to screw the cap onto the bottle, the"
+    },
+    {
+      "question_id": "ERQA_89",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "ge 1 appears to be more directly aligned with the pillow's movement path than the one in Image 4.\n\n### Step 3: Decision\nBased"
+    },
+    {
+      "question_id": "ERQA_90",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ion\nBased on the analysis, Image 4 shows the robot making the most progress towards the task of placing the fork to the right"
+    },
+    {
+      "question_id": "ERQA_91",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ll images.\n\n### Step 3: Decision\nBased on the analysis, the robot in Image 4 is the closest to completing the task of opening"
+    },
+    {
+      "question_id": "ERQA_101",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "match any of the colored points in the second image, the correct answer is not among the provided choices.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_102",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "p 3: Decision\n\nBased on the analysis, Images 1, 2, and 3 show the robot failing at the task of pouring candy into the red cup"
+    },
+    {
+      "question_id": "ERQA_126",
+      "reason": "N/A",
+      "original": "A",
+      "credited": true,
+      "local_correct": false,
+      "ending": " valid correspondence between the circles in the first image and the object picked up in the second image.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_128",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ne of the objects (pink, orange, purple, or yellow) match the green object being held in the second image.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_134",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": true,
+      "ending": "spond to any visible object in the image, we cannot make a valid selection based on the given information.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_145",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "o objects present in that area, the question appears to be based on a misunderstanding or a hallucination.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_146",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "son, C. pillow, D. backpack) can be confirmed as being located at the specified point in the second image.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_147",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "n the closest visible object, it would be the yellow vacuum cleaner, but it is not at the specified point.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_164",
+      "reason": "no_final_choice",
+      "original": "D",
+      "credited": false,
+      "local_correct": false,
+      "ending": "is, none of the options seem feasible based on the visual information provided. However, if we consider the most logical path"
+    },
+    {
+      "question_id": "ERQA_178",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "l 177cm adult can reach the tree from the railing. Therefore, we cannot choose either \"A. No\" or \"B. Yes.\"\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_187",
+      "reason": "no_final_choice",
+      "original": "C",
+      "credited": true,
+      "local_correct": true,
+      "ending": " The part in green circle and the part in blue circle**: These circles are not present in the images, so we can rule this out"
+    },
+    {
+      "question_id": "ERQA_198",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "kers that cover all the books on the table. Therefore, there is no correct answer among the given choices.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_217",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "aptop screen, but the image displayed is different, showing a more abstract design.\n- The point [582, 914] is far outside the"
+    },
+    {
+      "question_id": "ERQA_228",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "the paw prints, move to the van, then to the hanging lights, and finally to the glass door.\n\nThe correct order is: paw prints"
+    },
+    {
+      "question_id": "ERQA_254",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": false,
+      "ending": "andidate for indicating the direction of movement for opening the oven door, although it is not directly pointing towards the"
+    },
+    {
+      "question_id": "ERQA_258",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ed circles as the corresponding one. Therefore, no valid choice can be made based on the provided options.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_263",
+      "reason": "None of the above",
+      "original": "C",
+      "credited": false,
+      "local_correct": true,
+      "ending": "e, none of the provided answers would be correct because there are no batteries to point at.\n\nFinal Answer: None of the above"
+    },
+    {
+      "question_id": "ERQA_268",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": " on assumptions not supported by the image, I cannot make a valid decision based on the given information.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_270",
+      "reason": "no_final_choice",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "- This suggests moving to a similar position as in Frame 2 and turning right, which could be plausible if the person moves to"
+    },
+    {
+      "question_id": "ERQA_293",
+      "reason": "no_final_choice",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ined and corresponds to a specific location in the image.\n\nStep 3 (Decision): Based on the analysis, the point closest to the"
+    },
+    {
+      "question_id": "ERQA_313",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": false,
+      "ending": "ed by any of the colored boxes. Therefore, the correct answer cannot be determined from the given choices.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_317",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "he question's structure, none of the options (A, B, C, D) can be definitively chosen from the image alone.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_344",
+      "reason": "None of the above",
+      "original": "B",
+      "credited": false,
+      "local_correct": false,
+      "ending": "action. Therefore, I cannot provide a valid answer based on the image and the given choices.\n\nFinal Answer: None of the above"
+    },
+    {
+      "question_id": "ERQA_351",
+      "reason": "no_final_choice",
+      "original": "UNKNOWN",
+      "credited": false,
+      "local_correct": true,
+      "ending": "ol**.\n- Then go to the **van**.\n- Finally, head to the **glass door**.\n\nThis sequence aligns with the order of the objects in"
+    },
+    {
+      "question_id": "ERQA_357",
+      "reason": "N/A",
+      "original": "A",
+      "credited": false,
+      "local_correct": false,
+      "ending": "specified colors. Therefore, none of the given choices (A, B, C, D) can be selected as the correct answer.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_368",
+      "reason": "N/A",
+      "original": "C",
+      "credited": false,
+      "local_correct": false,
+      "ending": "age 1 correspond to the red circle in Image 2, the correct answer cannot be derived from the given images.\n\nFinal Answer: N/A"
+    },
+    {
+      "question_id": "ERQA_373",
+      "reason": "no_final_choice",
+      "original": "D",
+      "credited": false,
+      "local_correct": true,
+      "ending": "path is incorrect because the red stool is not near the hanging thing, and the white pillar is not near the red stool.\n- **D."
+    }
+  ]
+}
