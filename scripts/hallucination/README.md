@@ -15,7 +15,7 @@ python scripts/hallucination/analyze_hallucination.py --model_tag qwen25-vl-7b
 ## 交付验收清单
 - [x] 完成直答尾缀清洗和三步自检，使用正式预测量化纠偏与退化。
 - [x] 导出原始迁移报告和案例清单，并复核生成文本末尾的有效选项。
-- [ ] 人工核对 20 至 30 条负迁移题的分类和画面依据。AI 初审已覆盖原抽样 25 题及补充 3 题。
+- [x] 完成 28 道负迁移题的人工复核，覆盖原抽样 25 题和补充 3 题。4 题证据不足，保留为未能归因。
 
 ## 复现任务卡 3 的补充结果
 
@@ -25,11 +25,11 @@ python scripts/hallucination/analyze_hallucination.py --model_tag qwen25-vl-7b
 python scripts/hallucination/audit_card3.py
 ```
 
-脚本核对冻结题号、标准答案、原解析和对错字段，读取[原图标记](../../results/hallucination_native_cues.json)与[逐题初审](../../results/hallucination_review_qwen25-vl-7b.csv)，仅重新生成[补充统计](../../results/hallucination_audit_qwen25-vl-7b.json)。原图标记和错因分类是独立输入，脚本不会自动从预测推断它们。
+脚本核对冻结题号、标准答案、原解析和对错字段，读取[原图标记初筛](../../results/hallucination_native_cues.json)与[人工复核表](../../results/hallucination_review_qwen25-vl-7b.csv)，仅重新生成[补充统计](../../results/hallucination_audit_qwen25-vl-7b.json)。原图标记和错因分类是独立输入，脚本不会自动从预测推断它们。
 
 [报告第 3 章](../../results/hallucination_chapter3.md)区分团队主表和严格复核。若需要引用自动案例列表，请先查看最终答案。ERQA_13 和 ERQA_126 的自检原文以 N/A 结束，ERQA_187 没有最终选项。建议用 ERQA_18、ERQA_358 和 ERQA_260 分别展示编号遮挡、自检纠偏和选对但数错。
 
-复核时请另存 CSV，保留 `error_category` 和 `visual_evidence` 中的 AI 初审。将个人判断填到 `human_category` 和 `human_notes`，更新 `review_status`。汇总人工结果时仅统计确认过的行，并注明采用原抽样还是全部 28 题。
+第 3.3 节取自 `dense_loss_categories_human_reviewed`。脚本按 `human_category` 汇总人工分类，核验 `review_status` 和抽样范围。未确认或未填类别的记录会中断复算。原抽样 25 题计入 `template`，全部 28 题计入 `all`。AI 初审建议和画面依据保留在 `error_category` 与 `visual_evidence`，初审统计单独写入 `dense_loss_categories_ai_preliminary`。
 
 ## 读报告与人工复核
 

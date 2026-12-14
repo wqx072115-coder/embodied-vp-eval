@@ -26,6 +26,24 @@ class AuditTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     audit.load_mode("raw", samples)
 
+    def test_human_decisions_do_not_fall_back_to_ai(self):
+        row = dict(question_id="q1", review_set="原抽样", review_status="已人工确认",
+                   error_category="编号或色彩混淆", human_category="证据不足")
+        extra = dict(row, question_id="q2", review_set="补充", human_category="空间或方向误判")
+        result = audit.category_counts([row, extra], 1)
+        self.assertEqual(result["dense_loss_categories_ai_preliminary"]["all"], {"编号或色彩混淆": 2})
+        human = result["dense_loss_categories_human_reviewed"]
+        self.assertEqual(human["template"], {"证据不足": 1})
+        self.assertEqual(human["all"], {"证据不足": 1, "空间或方向误判": 1})
+
+    def test_incomplete_or_misgrouped_reviews_are_rejected(self):
+        row = dict(question_id="q", review_set="原抽样", review_status="已人工确认",
+                   error_category="证据不足", human_category="证据不足")
+        for change in (dict(review_status="待人工复核"), dict(human_category=" "),
+                       dict(review_set="补充")):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                audit.category_counts([dict(row, **change)], 1)
+
     def test_published_inputs(self):
         # Keep this regression check read-only, including the derived JSON.
         with patch.object(audit, "write_json") as write:
@@ -46,3 +64,8 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(result["unknown_by_mode"]["self_check"], 9)
         self.assertEqual(sum(c["n"] for c in result["raw_to_dense_by_cue_ai_preliminary"].values()), 250)
         self.assertEqual(sum(result["dense_loss_categories_ai_preliminary"]["all"].values()), 28)
+        human = result["dense_loss_categories_human_reviewed"]
+        self.assertEqual(sum(human["template"].values()), 25)
+        self.assertEqual(human["all"], {
+            "编号或色彩混淆": 11, "空间或方向误判": 7, "掩码遮挡或细节损失": 6, "证据不足": 4,
+        })

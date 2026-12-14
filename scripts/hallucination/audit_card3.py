@@ -63,6 +63,27 @@ def paired(a, b, ids):
     }
 
 
+def category_counts(rows, template_size):
+    """Count the original AI suggestions and the final human decisions separately."""
+    groups = {"template": rows[:template_size], "all": rows}
+    for i, row in enumerate(rows):
+        q = row["question_id"]
+        expected_set = "原抽样" if i < template_size else "补充"
+        if row["review_set"] != expected_set:
+            raise ValueError(f"{q}: wrong review set")
+        if row["review_status"] != "已人工确认" or not (row["human_category"] or "").strip():
+            raise ValueError(f"{q}: missing human confirmation or category")
+
+    def counts(column):
+        return {name: dict(Counter(r[column].strip() for r in group))
+                for name, group in groups.items()}
+
+    return {
+        "dense_loss_categories_ai_preliminary": counts("error_category"),
+        "dense_loss_categories_human_reviewed": counts("human_category"),
+    }
+
+
 def review_counts(preds, negatives):
     def read_rows(label):
         path = RESULTS / f"hallucination_review_{label}{TAG}.csv"
@@ -72,7 +93,7 @@ def review_counts(preds, negatives):
     template = read_rows("template_")
     rows = read_rows("")
     ids = [r["question_id"] for r in rows]
-    if (len(ids) != len(negatives) or set(ids) != set(negatives)
+    if (len(template) != 25 or len(ids) != len(negatives) or set(ids) != set(negatives)
             or ids[:len(template)] != [r["question_id"] for r in template]):
         raise ValueError("Review IDs must cover all losses with original template first")
     for row, q in zip(rows, ids):
@@ -81,8 +102,7 @@ def review_counts(preds, negatives):
                 raise ValueError(f"{q}: review answer differs for {mode}")
         if row["gt_answer"] != preds["raw"][q]["gt_answer"]:
             raise ValueError(f"{q}: review ground truth differs")
-    return {name: dict(Counter(r["error_category"] for r in group))
-            for name, group in [("template", rows[:len(template)]), ("all", rows)]}
+    return category_counts(rows, len(template))
 
 
 def main():
@@ -131,7 +151,7 @@ def main():
             t: paired(raw, dense, [q for q in samples if samples[q]["question_type"] == t])
             for t in types
         },
-        "dense_loss_categories_ai_preliminary": review_counts(preds, negatives),
+        **review_counts(preds, negatives),
         "local_to_self_check": paired(local, check, samples),
         "local_to_strict": paired(local, strict, samples),
         "on_raw_to_dense_losses_only": {
